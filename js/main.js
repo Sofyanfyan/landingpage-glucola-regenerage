@@ -636,9 +636,111 @@ function initModals() {
   });
 }
 
+function initScrollMotion() {
+  const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
+  const parallaxEls = Array.from(document.querySelectorAll('[data-parallax]'));
+  const reduceMotion =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (reduceMotion) {
+    revealEls.forEach((el) => el.classList.add('is-visible'));
+    return;
+  }
+
+  // Enable reveal transitions progressively only once JS is running
+  document.documentElement.classList.add('motion-ready');
+
+  // Helper: immediately reveal elements already above or inside the current viewport
+  const revealIfInOrAboveView = (el, observer) => {
+    const rect = el.getBoundingClientRect();
+    // Skip hidden branch (e.g. display:none desktop/mobile main)
+    if (rect.width === 0 && rect.height === 0) return false;
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    if (rect.top < vh * 0.94) {
+      el.classList.add('is-visible');
+      if (observer) observer.unobserve(el);
+      return true;
+    }
+    return false;
+  };
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.1,
+        rootMargin: '0px 0px -6% 0px',
+      }
+    );
+
+    revealEls.forEach((el) => {
+      observer.observe(el);
+    });
+
+    // Trigger initial viewport items on next animation frame for smooth first-paint Hero stagger
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        revealEls.forEach((el) => revealIfInOrAboveView(el, observer));
+      });
+    });
+  } else {
+    revealEls.forEach((el) => el.classList.add('is-visible'));
+  }
+
+  // Subtle Depth-of-Field Parallax for Desktop Foreground Berries (clamped ±36px)
+  if (parallaxEls.length) {
+    const MAX_OFFSET = 36;
+    let ticking = false;
+
+    const updateParallax = () => {
+      ticking = false;
+      if (window.innerWidth < 1024) {
+        parallaxEls.forEach((el) => el.style.setProperty('--py', '0px'));
+        return;
+      }
+
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      const vhCenter = vh * 0.5;
+
+      parallaxEls.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.width === 0 && rect.height === 0) return;
+        // Skip far off-screen items to keep scroll ultra-light
+        if (rect.bottom < -vh || rect.top > vh * 2) return;
+
+        const speed = parseFloat(el.getAttribute('data-parallax')) || -0.1;
+        const elCenter = rect.top + rect.height * 0.5;
+        const delta = elCenter - vhCenter;
+        const rawOffset = delta * speed;
+        const clamped = Math.max(-MAX_OFFSET, Math.min(MAX_OFFSET, rawOffset));
+        el.style.setProperty('--py', `${clamped.toFixed(2)}px`);
+      });
+    };
+
+    const requestParallaxTick = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateParallax);
+      }
+    };
+
+    window.addEventListener('scroll', requestParallaxTick, { passive: true });
+    window.addEventListener('resize', requestParallaxTick, { passive: true });
+    requestParallaxTick();
+  }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initLanguageSwitcher();
   initFaqAccordions();
   initModals();
   applyLanguage(detectInitialLang());
+  initScrollMotion();
 });
