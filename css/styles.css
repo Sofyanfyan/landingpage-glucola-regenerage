@@ -18,6 +18,10 @@
   /* Proportional desktop unit: 1u = 1px at 1920px viewport, fluid down to 1024px */
   --canvas-w: min(100vw, 1920px);
   --u: calc(var(--canvas-w) / 1920);
+
+  /* Proportional mobile unit: 1mu = 1px at 390px viewport, scales smoothly 320px..540px */
+  --mobile-w: min(100vw, 540px);
+  --mu: calc(var(--mobile-w) / 390);
 }
 
 html {
@@ -198,17 +202,112 @@ body {
   transition: transform 0.22s ease;
 }
 
+/* Mobile proportional canvas shell (max 540px centered on tablets) */
+.mobile-canvas {
+  width: 100%;
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* Mobile section background gradients matching Glucola Indonesia & English mobile frames */
+.mobile-hero-surface {
+  background: radial-gradient(120% 55% at 50% 42%, #efe4fa 0%, #faf6fe 55%, #ffffff 100%);
+}
+
 .mobile-lavender-surface {
-  background: linear-gradient(180deg, #faf7fd 0%, #f3ebf9 50%, #f9f5fc 100%);
+  background: linear-gradient(180deg, #fbf9fe 0%, #f5eefb 50%, #faf7fd 100%);
+}
+
+.mobile-age-surface {
+  background: linear-gradient(180deg, #faf7fd 0%, #eddbf9 35%, #f3e6fb 70%, #faf7fd 100%);
+}
+
+.mobile-why-surface {
+  background: linear-gradient(180deg, #fbf9fe 0%, #f6effc 48%, #f8f2fc 100%);
 }
 
 .mobile-research-surface {
   background: linear-gradient(180deg, #f3ebf9 0%, #e4d4f4 45%, #ecdaf7 100%);
 }
 
-/* Soft radial mask for cropped portraits/products on mobile */
+/* Soft edge masks for seamless full-bleed photos on mobile */
 .soft-fade-bottom {
   -webkit-mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
   mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
+}
+
+.soft-fade-y {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 11%, black 85%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 11%, black 85%, transparent 100%);
+}
+
+.soft-fade-y-strong {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 16%, black 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 16%, black 80%, transparent 100%);
+}
+
+.soft-fade-edges {
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent 0%, black 10%, black 88%, transparent 100%),
+    linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, transparent 0%, black 10%, black 88%, transparent 100%),
+    linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  mask-composite: intersect;
+}
+
+/* Seamless 2x2 Age Progression portrait feathering */
+.age-tile-tl {
+  -webkit-mask-image:
+    linear-gradient(to right, black 78%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 10%, black 76%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, black 78%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 10%, black 76%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.age-tile-tr {
+  -webkit-mask-image:
+    linear-gradient(to left, black 78%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 10%, black 76%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to left, black 78%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 10%, black 76%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.age-tile-bl {
+  -webkit-mask-image:
+    linear-gradient(to right, black 78%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 16%, black 82%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, black 78%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 16%, black 82%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.age-tile-br {
+  -webkit-mask-image:
+    linear-gradient(to left, black 78%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 16%, black 82%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to left, black 78%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 16%, black 82%, transparent 100%);
+  mask-composite: intersect;
+}
+
+/* Mobile Why-Choose benefit card matching Figma mobile */
+.mobile-why-card {
+  box-shadow: 0 6px 18px rgba(108, 72, 168, 0.14);
+}
+
+.mobile-why-icon-ring {
+  box-shadow: 0 4px 12px rgba(91, 57, 147, 0.18);
 }

@@ -45,16 +45,16 @@
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body class="bg-white lg:bg-[#f7f2fc] text-[#603d99] antialiased selection:bg-[#a881e7]/30 selection:text-[#5b3993]">
+<body class="bg-[#f7f2fc] text-[#603d99] antialiased selection:bg-[#a881e7]/30 selection:text-[#5b3993]">
 
-  <!-- Ultrawide guard: lock maximum layout width at 1920px and center horizontally -->
-  <div class="site-shell mx-auto w-full max-w-[1920px] bg-white lg:shadow-[0_0_40px_rgba(91,57,147,0.08)]">
+  <!-- Ultrawide guard: lock maximum layout width at 1920px (desktop) / 540px (mobile/tablet) and center horizontally -->
+  <div class="site-shell mx-auto w-full max-w-[1920px] bg-transparent lg:bg-white lg:shadow-[0_0_40px_rgba(91,57,147,0.08)]">
 
   <!-- =====================================================================
        TOP NAVIGATION BAR (Shared Desktop & Mobile — IND / ENG Switcher)
        ===================================================================== -->
-  <header class="sticky top-0 z-50 w-full bg-[#a881e7] shadow-sm">
-    <div class="mx-auto flex h-11 max-w-[1920px] items-center justify-end px-4 lg:h-[calc(var(--u)*67)] lg:min-h-[48px] lg:max-h-[67px] lg:px-[calc(var(--u)*29)]">
+  <header class="sticky top-0 z-50 mx-auto w-full max-w-[540px] bg-[#a881e7] shadow-sm lg:max-w-none">
+    <div class="mx-auto flex h-[calc(var(--mu)*36)] min-h-[34px] max-h-[46px] max-w-[540px] items-center justify-end px-[calc(var(--mu)*12)] lg:h-[calc(var(--u)*67)] lg:min-h-[48px] lg:max-h-[67px] lg:max-w-[1920px] lg:px-[calc(var(--u)*29)]">
       <div id="langSwitcher" class="lang-switcher relative">
         <button
           id="langTrigger"
@@ -62,10 +62,10 @@
           aria-haspopup="listbox"
           aria-expanded="false"
           aria-label="Switch language"
-          class="flex items-center gap-1.5 rounded-full px-3 py-1 font-inter text-sm font-medium tracking-wide text-white transition hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-white/60 lg:text-[clamp(16px,calc(var(--u)*26.4),26.4px)]"
+          class="flex items-center gap-1 rounded-full px-2 py-0.5 font-inter text-[calc(var(--mu)*12)] font-medium tracking-wide text-white transition hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-white/60 lg:gap-1.5 lg:px-3 lg:py-1 lg:text-[clamp(16px,calc(var(--u)*26.4),26.4px)]"
         >
           <span data-i18n="langCode">IND</span>
-          <svg class="h-3.5 w-3.5 lg:h-4 lg:w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <svg class="h-3 w-3 lg:h-4 lg:w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
             <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
           </svg>
         </button>
@@ -1181,616 +1181,918 @@
   </main>
 
   <!-- =====================================================================
-       MOBILE EXPERIENCE (< 1024px — Matching Glucola Indonesia & English Mobile)
+       MOBILE EXPERIENCE (< 1024px — Precision Slicing Matching Figma 8833:995 & 8833:2435)
        ===================================================================== -->
   <main class="block lg:hidden bg-[#f7f2fc]">
-    <div class="mx-auto max-w-[480px] overflow-hidden bg-white shadow-sm">
+    <div class="mobile-canvas relative overflow-hidden bg-white shadow-[0_0_32px_rgba(91,57,147,0.08)]">
 
       <!-- MOBILE SECTION 1: HERO -->
-      <section class="relative overflow-hidden bg-gradient-to-b from-[#faf6fe] via-[#f6eefc] to-[#f8f3fd] px-5 pt-4 pb-6 text-center">
-        <!-- MCI Logo -->
-        <img src="assets/figma/406a564736e157b3.png" alt="MCI One More" class="mx-auto h-14 w-14 object-contain" />
+      <section class="mobile-hero-surface relative overflow-hidden text-center" style="padding-top: calc(var(--mu) * 18); padding-bottom: calc(var(--mu) * 26);">
+        <!-- MCI One More Logo -->
+        <img
+          src="assets/figma/406a564736e157b3.png"
+          alt="MCI One More"
+          class="mx-auto object-contain"
+          style="width: calc(var(--mu) * 58); height: calc(var(--mu) * 58);"
+        />
 
         <!-- Eyebrow & H1 -->
-        <p data-i18n="heroEyebrow" class="text-brand-gradient font-playfair mt-1 text-xl font-medium italic">
+        <p
+          data-i18n="heroEyebrow"
+          class="text-brand-gradient font-playfair font-medium italic"
+          style="margin-top: calc(var(--mu) * 8); font-size: calc(var(--mu) * 20.5); line-height: 1.15; letter-spacing: calc(var(--mu) * -0.4);"
+        >
           Usia bertambah? No Worries!
         </p>
-        <h1 class="text-brand-gradient font-playfair mt-1 text-[38px] font-semibold leading-[1.08] tracking-tight">
-          <span class="block" data-i18n="heroTitleLine1">Rawat Kulit </span>
-          <span class="block" data-i18n="heroTitleLine2">Ala Artis Korea!</span>
+        <h1
+          class="text-brand-gradient font-playfair font-semibold"
+          style="margin-top: calc(var(--mu) * 6); font-size: calc(var(--mu) * 40); line-height: 1.07; letter-spacing: calc(var(--mu) * -1.1);"
+        >
+          <span class="block" data-i18n="heroTitleMobileLine1">Rawat Kulit</span>
+          <span class="block" data-i18n="heroTitleMobileLine2">Ala Artis Korea!</span>
         </h1>
-        <p data-i18n-html="heroSubMobileHtml" class="font-poppins mx-auto mt-2.5 max-w-[310px] text-[12.5px] font-medium leading-snug text-[#603d99]">
+        <p
+          data-i18n-html="heroSubMobileHtml"
+          class="font-poppins mx-auto font-medium text-[#603d99]"
+          style="margin-top: calc(var(--mu) * 12); max-width: calc(var(--mu) * 336); font-size: calc(var(--mu) * 13); line-height: 1.42;"
+        >
           Lengkapi perawatan kulit dari luar dan nutrisi kecantikan dari dalam bersama <strong class="font-bold">Glucola RegenerAge II</strong>
         </p>
 
-        <!-- Hero Visual: Model + Product Box -->
-        <div class="relative mx-auto mt-3 w-full max-w-[380px]">
-          <img src="assets/mobile/hero-model.png" alt="Glucola RegenerAge II" class="soft-fade-bottom mx-auto w-[86%] rounded-2xl object-cover" />
+        <!-- Full-Bleed Hero Visual: Model + Product Box seamlessly blended -->
+        <div class="relative w-full" style="margin-top: calc(var(--mu) * 6);">
+          <img
+            src="assets/mobile/hero-model.png"
+            alt="Glucola RegenerAge II Hero"
+            class="soft-fade-y pointer-events-none block w-full object-cover"
+          />
           <img
             src="assets/figma/5efc92a21e0f8aaa.png"
-            alt="Glucola RegenerAge II Box"
-            class="pointer-events-none absolute -bottom-2 right-2 w-[48%] drop-shadow-xl"
-            style="transform: rotate(3deg);"
+            alt="Glucola RegenerAge II Product Box"
+            class="pointer-events-none absolute drop-shadow-[0_10px_20px_rgba(91,57,147,0.18)]"
+            style="right: calc(var(--mu) * 18); bottom: calc(var(--mu) * 2); width: calc(var(--mu) * 184); transform: rotate(2.5deg);"
           />
         </div>
 
-        <!-- 3 Certification Badges Row -->
-        <div class="mt-6 grid grid-cols-3 gap-1.5">
-          <!-- Halal -->
-          <div class="flex items-center rounded-xl bg-white p-1 shadow-sm ring-1 ring-[#ebe4f5]">
-            <div class="relative flex h-7 w-7 shrink-0 items-center justify-center">
-              <img src="assets/figma/4f273100853c4b68.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/f2f94e2f66cd4980.svg" alt="" class="icon-flip-y relative h-4 w-3.5 object-contain" />
+        <!-- 3 Certification Badges (Exact Figma Mobile Split-Pill Style, Zero Truncation) -->
+        <div
+          class="relative z-10 grid grid-cols-3"
+          style="margin-top: calc(var(--mu) * 10); padding-left: calc(var(--mu) * 9); padding-right: calc(var(--mu) * 9); gap: calc(var(--mu) * 6);"
+        >
+          <!-- Halal MUI -->
+          <div class="flex items-stretch overflow-hidden bg-white shadow-[0_2px_10px_rgba(120,83,178,0.12)]" style="border-radius: calc(var(--mu) * 6); height: calc(var(--mu) * 35);">
+            <div class="flex shrink-0 items-center justify-center bg-[#a881e7]" style="width: calc(var(--mu) * 34); border-radius: calc(var(--mu) * 6);">
+              <img src="assets/figma/f2f94e2f66cd4980.svg" alt="Halal MUI" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 16); height: calc(var(--mu) * 24);" />
             </div>
-            <div class="ml-1 min-w-0 flex-1 text-left">
-              <p data-i18n="badgeHalalTitle" class="truncate text-[9.5px] font-semibold leading-tight text-[#603d99]">Halal MUI</p>
-              <p data-i18n="badgeHalalSub" class="mt-0.5 truncate rounded bg-gradient-to-l from-[#a881e7] to-[#caaee9] px-1 py-0.5 text-[6.5px] font-semibold text-white">ID00410000262430921</p>
-            </div>
-          </div>
-          <!-- BPOM -->
-          <div class="flex items-center rounded-xl bg-white p-1 shadow-sm ring-1 ring-[#ebe4f5]">
-            <div class="relative flex h-7 w-7 shrink-0 items-center justify-center">
-              <img src="assets/figma/d6f73a73e1bdcb40.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/6184fca4d4278104.svg" alt="" class="icon-flip-y relative h-4 w-5 object-contain" />
-            </div>
-            <div class="ml-1 min-w-0 flex-1 text-left">
-              <p data-i18n="badgeBpomTitle" class="truncate text-[9.5px] font-semibold leading-tight text-[#603d99]">BPOM RI</p>
-              <p data-i18n="badgeBpomSub" class="mt-0.5 truncate rounded bg-gradient-to-l from-[#a881e7] to-[#caaee9] px-1 py-0.5 text-[6.8px] font-semibold text-white">MD 867031013367</p>
+            <div class="flex min-w-0 flex-1 flex-col text-left">
+              <div class="flex flex-1 items-center bg-white" style="padding-left: calc(var(--mu) * 4.5); padding-right: calc(var(--mu) * 3);">
+                <span data-i18n="badgeHalalTitle" class="font-poppins font-semibold text-[#603d99] whitespace-nowrap" style="font-size: calc(var(--mu) * 10); line-height: 1;">Halal MUI</span>
+              </div>
+              <div class="flex items-center bg-gradient-to-l from-[#9e74e2] to-[#b591ec]" style="height: calc(var(--mu) * 15.5); padding-left: calc(var(--mu) * 4); padding-right: calc(var(--mu) * 3);">
+                <span data-i18n="badgeHalalSub" class="font-poppins font-semibold text-white whitespace-nowrap" style="font-size: calc(var(--mu) * 6.5); letter-spacing: -0.02em; line-height: 1;">ID00410000262430921</span>
+              </div>
             </div>
           </div>
-          <!-- Vegan -->
-          <div class="flex items-center rounded-xl bg-white p-1 shadow-sm ring-1 ring-[#ebe4f5]">
-            <div class="relative flex h-7 w-7 shrink-0 items-center justify-center">
-              <img src="assets/figma/70d762218bb4e075.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/a213419e45bd2df2.svg" alt="" class="icon-flip-y relative h-3.5 w-4 object-contain" />
+
+          <!-- BPOM RI -->
+          <div class="flex items-stretch overflow-hidden bg-white shadow-[0_2px_10px_rgba(120,83,178,0.12)]" style="border-radius: calc(var(--mu) * 6); height: calc(var(--mu) * 35);">
+            <div class="flex shrink-0 items-center justify-center bg-[#a881e7]" style="width: calc(var(--mu) * 34); border-radius: calc(var(--mu) * 6);">
+              <img src="assets/figma/6184fca4d4278104.svg" alt="BPOM RI" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 24); height: calc(var(--mu) * 21);" />
             </div>
-            <div class="ml-1 min-w-0 flex-1 text-left">
-              <p data-i18n="badgeVeganTitle" class="truncate text-[9.5px] font-semibold leading-tight text-[#603d99]">Vegan Friendly</p>
-              <p data-i18n="badgeVeganSub" class="mt-0.5 truncate rounded bg-gradient-to-l from-[#a881e7] to-[#caaee9] px-1 py-0.5 text-[6.8px] font-semibold text-white">Bebas zat hewani</p>
+            <div class="flex min-w-0 flex-1 flex-col text-left">
+              <div class="flex flex-1 items-center bg-white" style="padding-left: calc(var(--mu) * 5); padding-right: calc(var(--mu) * 3);">
+                <span data-i18n="badgeBpomTitle" class="font-poppins font-semibold text-[#603d99] whitespace-nowrap" style="font-size: calc(var(--mu) * 10); line-height: 1;">BPOM RI</span>
+              </div>
+              <div class="flex items-center bg-gradient-to-l from-[#9e74e2] to-[#b591ec]" style="height: calc(var(--mu) * 15.5); padding-left: calc(var(--mu) * 4.5); padding-right: calc(var(--mu) * 3);">
+                <span data-i18n="badgeBpomSub" class="font-poppins font-semibold text-white whitespace-nowrap" style="font-size: calc(var(--mu) * 7.6); letter-spacing: -0.01em; line-height: 1;">MD 867031013367</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vegan Friendly -->
+          <div class="flex items-stretch overflow-hidden bg-white shadow-[0_2px_10px_rgba(120,83,178,0.12)]" style="border-radius: calc(var(--mu) * 6); height: calc(var(--mu) * 35);">
+            <div class="flex shrink-0 items-center justify-center bg-[#a881e7]" style="width: calc(var(--mu) * 34); border-radius: calc(var(--mu) * 6);">
+              <img src="assets/figma/a213419e45bd2df2.svg" alt="Vegan Friendly" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 22); height: calc(var(--mu) * 16);" />
+            </div>
+            <div class="flex min-w-0 flex-1 flex-col text-left">
+              <div class="flex flex-1 items-center bg-white" style="padding-left: calc(var(--mu) * 4.5); padding-right: calc(var(--mu) * 3);">
+                <span data-i18n="badgeVeganTitle" class="font-poppins font-semibold text-[#603d99] whitespace-nowrap" style="font-size: calc(var(--mu) * 9.5); line-height: 1;">Vegan Friendly</span>
+              </div>
+              <div class="flex items-center bg-gradient-to-l from-[#9e74e2] to-[#b591ec]" style="height: calc(var(--mu) * 15.5); padding-left: calc(var(--mu) * 4.5); padding-right: calc(var(--mu) * 3);">
+                <span data-i18n="badgeVeganSubMobile" class="font-poppins font-semibold text-white whitespace-nowrap" style="font-size: calc(var(--mu) * 7.2); letter-spacing: -0.01em; line-height: 1;">Bebas dari zat hewani</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- MOBILE SECTION 2: PROBLEM / SKIN CONCERNS -->
-      <section class="mobile-lavender-surface relative px-5 py-8 text-center">
-        <p data-i18n-html="problemEyebrow" class="font-poppins text-base font-medium text-[#603d99]">
-          Seiring Bertambahnya Usia<span class="italic">..</span>
-        </p>
-        <h2 class="text-brand-gradient font-playfair mt-1 text-[32px] font-medium leading-[1.15]">
-          <span class="block" data-i18n="problemTitleLine1">Apa yang Mulai </span>
-          <span class="block" data-i18n="problemTitleLine2">Anda Rasakan dari Kulit?</span>
-        </h2>
+      <!-- MOBILE SECTION 2: SKIN CONCERNS / PROBLEM -->
+      <section class="mobile-lavender-surface relative overflow-hidden text-center" style="padding-top: calc(var(--mu) * 24); padding-bottom: calc(var(--mu) * 32);">
+        <div style="padding-left: calc(var(--mu) * 18); padding-right: calc(var(--mu) * 18);">
+          <p
+            data-i18n-html="problemEyebrowMobile"
+            class="font-poppins font-normal text-[#603d99]"
+            style="font-size: calc(var(--mu) * 14.5); line-height: 1.2;"
+          >
+            Seiring bertambahnya usia...
+          </p>
+          <h2
+            class="text-brand-gradient font-playfair font-medium"
+            style="margin-top: calc(var(--mu) * 6); font-size: calc(var(--mu) * 31); line-height: 1.14; letter-spacing: calc(var(--mu) * -0.7);"
+          >
+            <span class="block" data-i18n="problemTitleMobileLine1">Apa yang Mulai Anda</span>
+            <span class="block" data-i18n="problemTitleMobileLine2">Rasakan dari Kulit?</span>
+          </h2>
+          <!-- Pink Brushstroke Accent matching Figma Mobile -->
+          <img
+            src="assets/figma/20e998d071d94f50.svg"
+            alt=""
+            class="pointer-events-none mx-auto"
+            style="margin-top: calc(var(--mu) * 8); width: calc(var(--mu) * 175); height: calc(var(--mu) * 10);"
+          />
+        </div>
 
-        <!-- Model holding skincare -->
-        <div class="mx-auto mt-4 max-w-[340px]">
-          <img src="assets/mobile/problem-model.png" alt="Skincare Routine" class="soft-fade-bottom mx-auto w-full rounded-2xl object-cover" />
+        <!-- Full-Bleed Model Holding Skincare -->
+        <div class="relative w-full" style="margin-top: calc(var(--mu) * 10);">
+          <img
+            src="assets/mobile/problem-model.png"
+            alt="Skincare Routine"
+            class="soft-fade-y pointer-events-none block w-full object-cover"
+          />
         </div>
 
         <!-- 5 Symptoms List -->
-        <ul class="mx-auto mt-5 flex max-w-[340px] flex-col gap-3 text-left">
-          <li class="flex items-center gap-3">
-            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#eaa5dd]">
-              <img src="assets/figma/7d2b58a3c478bb4a.svg" alt="" class="icon-flip-y h-6 w-6 object-contain" />
+        <ul
+          class="mx-auto flex flex-col text-left"
+          style="margin-top: calc(var(--mu) * 10); max-width: calc(var(--mu) * 336); gap: calc(var(--mu) * 11); padding-left: calc(var(--mu) * 14); padding-right: calc(var(--mu) * 14);"
+        >
+          <li class="flex items-center" style="gap: calc(var(--mu) * 12);">
+            <span class="flex shrink-0 items-center justify-center bg-[#eaa5dd]" style="width: calc(var(--mu) * 32); height: calc(var(--mu) * 32); border-radius: calc(var(--mu) * 7);">
+              <img src="assets/figma/7d2b58a3c478bb4a.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 22); height: calc(var(--mu) * 22);" />
             </span>
-            <span data-i18n="symptom1" class="font-poppins text-[15px] font-medium text-[#603d99]">Kulit mulai terlihat kusam</span>
+            <span data-i18n="symptom1Mobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 14.2); line-height: 1.25;">Kulit mulai terlihat kusam</span>
           </li>
-          <li class="flex items-center gap-3">
-            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#eaa5dd]">
-              <img src="assets/figma/6e21dd7a65c9cb20.svg" alt="" class="icon-flip-y h-5 w-5 object-contain" />
+          <li class="flex items-center" style="gap: calc(var(--mu) * 12);">
+            <span class="flex shrink-0 items-center justify-center bg-[#eaa5dd]" style="width: calc(var(--mu) * 32); height: calc(var(--mu) * 32); border-radius: calc(var(--mu) * 7);">
+              <img src="assets/figma/6e21dd7a65c9cb20.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 19); height: calc(var(--mu) * 19);" />
             </span>
-            <span data-i18n="symptom2" class="font-poppins text-[15px] font-medium text-[#603d99]">Terasa lebih kering</span>
+            <span data-i18n="symptom2Mobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 14.2); line-height: 1.25;">Terasa lebih kering</span>
           </li>
-          <li class="flex items-center gap-3">
-            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#eaa5dd]">
-              <img src="assets/figma/8282c076c458c285.svg" alt="" class="icon-flip-y h-6 w-6 object-contain" />
+          <li class="flex items-center" style="gap: calc(var(--mu) * 12);">
+            <span class="flex shrink-0 items-center justify-center bg-[#eaa5dd]" style="width: calc(var(--mu) * 32); height: calc(var(--mu) * 32); border-radius: calc(var(--mu) * 7);">
+              <img src="assets/figma/8282c076c458c285.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 21); height: calc(var(--mu) * 21);" />
             </span>
-            <span data-i18n="symptom3" class="font-poppins text-[15px] font-medium text-[#603d99]">Kekenyalan mulai berkurang</span>
+            <span data-i18n="symptom3Mobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 14.2); line-height: 1.25;">Kekenyalan mulai berkurang</span>
           </li>
-          <li class="flex items-center gap-3">
-            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#eaa5dd]">
-              <img src="assets/figma/756de70ca1a9d2d2.svg" alt="" class="icon-flip-y h-6 w-5 object-contain" />
+          <li class="flex items-center" style="gap: calc(var(--mu) * 12);">
+            <span class="flex shrink-0 items-center justify-center bg-[#eaa5dd]" style="width: calc(var(--mu) * 32); height: calc(var(--mu) * 32); border-radius: calc(var(--mu) * 7);">
+              <img src="assets/figma/756de70ca1a9d2d2.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 20); height: calc(var(--mu) * 22);" />
             </span>
-            <span data-i18n="symptom4" class="font-poppins text-[15px] font-medium text-[#603d99]">Garis halus mulai terlihat</span>
+            <span data-i18n="symptom4Mobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 14.2); line-height: 1.25;">Garis halus mulai terlihat</span>
           </li>
-          <li class="flex items-center gap-3">
-            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#eaa5dd]">
-              <img src="assets/figma/47df67a6314327f3.svg" alt="" class="icon-flip-y h-6 w-4 object-contain" />
+          <li class="flex items-center" style="gap: calc(var(--mu) * 12);">
+            <span class="flex shrink-0 items-center justify-center bg-[#eaa5dd]" style="width: calc(var(--mu) * 32); height: calc(var(--mu) * 32); border-radius: calc(var(--mu) * 7);">
+              <img src="assets/figma/47df67a6314327f3.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 16); height: calc(var(--mu) * 22);" />
             </span>
-            <span data-i18n="symptom5" class="font-poppins text-[15px] font-medium text-[#603d99]">Kulit mudah terlihat lelah</span>
+            <span data-i18n="symptom5Mobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 14.2); line-height: 1.25;">Kulit mudah terlihat lelah</span>
           </li>
         </ul>
 
-        <!-- Prompt + Pill CTA -->
-        <p data-i18n-html="problemPromptHtml" class="font-poppins mx-auto mt-6 max-w-[310px] text-[13px] font-medium text-[#603d99]">
-          Ingin <strong class="font-bold">menjaga kulit sebelum tanda usia semakin terlihat</strong>?
+        <!-- Prompt + Pill CTA flanked by Figma-style delicate pink hearts -->
+        <p
+          data-i18n-html="problemPromptMobileHtml"
+          class="font-poppins mx-auto font-medium text-[#603d99]"
+          style="margin-top: calc(var(--mu) * 24); max-width: calc(var(--mu) * 320); font-size: calc(var(--mu) * 13); line-height: 1.38;"
+        >
+          Ingin menjaga kulit sebelum tanda usia semakin terlihat?
         </p>
-        <div class="mt-2.5 flex items-center justify-center gap-2">
-          <span class="text-lg text-[#e661e2]" aria-hidden="true">♡</span>
+        <div class="flex items-center justify-center" style="margin-top: calc(var(--mu) * 12); gap: calc(var(--mu) * 8); padding-left: calc(var(--mu) * 12); padding-right: calc(var(--mu) * 12);">
+          <svg class="shrink-0" style="width: calc(var(--mu) * 20); height: calc(var(--mu) * 22); transform: rotate(-10deg);" viewBox="0 0 24 24" fill="none" stroke="#e472c8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20.5C12 20.5 4 14.6 4 8.8C4 6 6.2 4 8.8 4C10.5 4 11.7 5 12 6.2C12.3 5 13.5 4 15.2 4C17.8 4 20 6 20 8.8C20 14.6 12 20.5 12 20.5Z" />
+          </svg>
           <a
             href="#vegan-mobile"
             data-i18n="problemCta"
-            class="inline-block rounded-full bg-[#e8d5f5] px-5 py-2 font-playfair text-[19px] font-medium text-[#603d99] shadow-sm transition hover:bg-[#dfc5f2]"
+            class="inline-block rounded-full bg-[#ead9f6] font-playfair font-medium text-[#603d99] shadow-[0_2px_8px_rgba(120,83,178,0.1)] transition hover:bg-[#e1c8f3]"
+            style="padding: calc(var(--mu) * 7) calc(var(--mu) * 22); font-size: calc(var(--mu) * 19.5); line-height: 1.15; letter-spacing: calc(var(--mu) * -0.4);"
           >
             Temukan Beauty Routine Saya
           </a>
-          <span class="text-lg text-[#e661e2]" aria-hidden="true">♡</span>
+          <svg class="shrink-0" style="width: calc(var(--mu) * 20); height: calc(var(--mu) * 22); transform: rotate(10deg);" viewBox="0 0 24 24" fill="none" stroke="#e472c8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20.5C12 20.5 4 14.6 4 8.8C4 6 6.2 4 8.8 4C10.5 4 11.7 5 12 6.2C12.3 5 13.5 4 15.2 4C17.8 4 20 6 20 8.8C20 14.6 12 20.5 12 20.5Z" />
+          </svg>
         </div>
       </section>
 
-      <!-- MOBILE SECTION 3: AGE PROGRESSION (2x2 Grid matching mobile_id_2.png) -->
-      <section class="relative overflow-hidden bg-gradient-to-b from-[#f6eefc] via-[#eddbf8] to-[#f8f3fd] px-4 py-8 text-center">
-        <p data-i18n="ageLeadMobile" class="font-poppins mx-auto max-w-[350px] text-[13.5px] font-medium leading-relaxed text-[#603d99]">
+      <!-- MOBILE SECTION 3: AGE PROGRESSION (Seamless Full-Bleed 2x2 Collage matching Figma) -->
+      <section class="mobile-age-surface relative overflow-hidden text-center" style="padding-top: calc(var(--mu) * 20); padding-bottom: calc(var(--mu) * 28);">
+        <p
+          data-i18n="ageLeadMobile"
+          class="font-poppins relative z-10 mx-auto font-medium text-[#603d99]"
+          style="max-width: calc(var(--mu) * 340); padding-left: calc(var(--mu) * 14); padding-right: calc(var(--mu) * 14); font-size: calc(var(--mu) * 13); line-height: 1.45;"
+        >
           Seiring bertambahnya usia dan aktivitas sehari-hari, kulit dapat mengalami perubahan pada kelembapan, warna, elastisitas, dan tampilan garis halus.
         </p>
 
-        <div class="mt-5 grid grid-cols-2 gap-3">
-          <!-- Age 20 -->
-          <div class="relative overflow-hidden rounded-2xl shadow-sm">
-            <img src="assets/mobile/age-20.png" alt="Age 20 Maintain" class="aspect-[4/4.6] w-full object-cover object-top" />
-            <div class="absolute bottom-2 left-2 flex items-center">
-              <div class="flex h-14 w-14 flex-col items-center justify-center rounded-full border-2 border-white bg-[#eaa5dd] text-white shadow">
-                <span data-i18n="agePrefix" class="font-playfair text-[10px] leading-none">Umur</span>
-                <span class="font-playfair text-[26px] font-medium leading-none">20</span>
+        <!-- Seamless 2x2 Collage Canvas (Zero card borders or grid gutters) -->
+        <div class="relative w-full overflow-hidden" style="margin-top: calc(var(--mu) * 12);">
+          <!-- Top soft mist seam -->
+          <img
+            src="assets/figma/80caeeec9d7ff722.png"
+            alt=""
+            class="pointer-events-none absolute left-0 z-20 w-full object-cover opacity-75"
+            style="top: calc(var(--mu) * -28); height: calc(var(--mu) * 56);"
+          />
+
+          <!-- Row 1: Age 20 & Age 30 -->
+          <div class="relative flex w-full">
+            <!-- Age 20 -->
+            <div class="relative w-[53%] shrink-0">
+              <img
+                src="assets/mobile/age-20.png"
+                alt="Umur 20 Maintain"
+                class="age-tile-tl block w-full object-cover object-top"
+                style="aspect-ratio: 4/4.65;"
+              />
+              <!-- Badge Pair 20 -->
+              <div class="absolute z-20 flex items-center" style="left: calc(var(--mu) * 38); bottom: calc(var(--mu) * 16);">
+                <div class="flex flex-col items-center justify-center rounded-full border-[1.5px] border-white bg-[#eaa5dd]/95 text-white shadow-[0_3px_10px_rgba(91,57,147,0.2)]" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);">
+                  <span data-i18n="agePrefix" class="font-playfair font-medium" style="font-size: calc(var(--mu) * 11.5); line-height: 1;">Umur</span>
+                  <span class="font-playfair font-medium text-shadow-age" style="font-size: calc(var(--mu) * 26); line-height: 0.92;">20</span>
+                </div>
+                <div class="flex items-center justify-center rounded-full bg-white/95 text-[#603d99] shadow-sm" style="margin-left: calc(var(--mu) * -10); margin-top: calc(var(--mu) * -18); width: calc(var(--mu) * 46); height: calc(var(--mu) * 46);">
+                  <span data-i18n="age20Tag" class="font-poppins font-medium" style="font-size: calc(var(--mu) * 9.5);">Maintain</span>
+                </div>
               </div>
-              <div class="-ml-2 -mt-5 flex h-11 w-11 items-center justify-center rounded-full bg-white/95 text-[9.5px] font-medium text-[#603d99] shadow">
-                <span data-i18n="age20Tag">Maintain</span>
+            </div>
+
+            <!-- Age 30 -->
+            <div class="relative -ml-[6%] w-[53%] shrink-0">
+              <img
+                src="assets/mobile/age-30.png"
+                alt="Umur 30 Protect"
+                class="age-tile-tr block w-full object-cover object-top"
+                style="aspect-ratio: 4/4.65;"
+              />
+              <!-- Badge Pair 30 -->
+              <div class="absolute z-20 flex items-center" style="left: calc(var(--mu) * 34); bottom: calc(var(--mu) * 16);">
+                <div class="flex flex-col items-center justify-center rounded-full border-[1.5px] border-white bg-[#eaa5dd]/95 text-white shadow-[0_3px_10px_rgba(91,57,147,0.2)]" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);">
+                  <span data-i18n="agePrefix" class="font-playfair font-medium" style="font-size: calc(var(--mu) * 11.5); line-height: 1;">Umur</span>
+                  <span class="font-playfair font-medium text-shadow-age" style="font-size: calc(var(--mu) * 26); line-height: 0.92;">30</span>
+                </div>
+                <div class="flex items-center justify-center rounded-full bg-white/95 text-[#603d99] shadow-sm" style="margin-left: calc(var(--mu) * -10); margin-top: calc(var(--mu) * -18); width: calc(var(--mu) * 46); height: calc(var(--mu) * 46);">
+                  <span data-i18n="age30Tag" class="font-poppins font-medium" style="font-size: calc(var(--mu) * 9.5);">Protect</span>
+                </div>
               </div>
             </div>
           </div>
-          <!-- Age 30 -->
-          <div class="relative overflow-hidden rounded-2xl shadow-sm">
-            <img src="assets/mobile/age-30.png" alt="Age 30 Protect" class="aspect-[4/4.6] w-full object-cover object-top" />
-            <div class="absolute bottom-2 left-2 flex items-center">
-              <div class="flex h-14 w-14 flex-col items-center justify-center rounded-full border-2 border-white bg-[#eaa5dd] text-white shadow">
-                <span data-i18n="agePrefix" class="font-playfair text-[10px] leading-none">Umur</span>
-                <span class="font-playfair text-[26px] font-medium leading-none">30</span>
+
+          <!-- Row 2: Age 40 & Age 50 (pulled smoothly upward to form one continuous collage) -->
+          <div class="relative flex w-full" style="margin-top: calc(var(--mu) * -32);">
+            <!-- Age 40 -->
+            <div class="relative w-[53%] shrink-0 overflow-hidden">
+              <img
+                src="assets/mobile/age-40.png"
+                alt="Umur 40 Support"
+                class="age-tile-bl block w-full object-cover"
+                style="aspect-ratio: 4/4.75; object-position: 75% top; transform: scale(1.07); transform-origin: right top;"
+              />
+              <!-- Badge Pair 40 -->
+              <div class="absolute z-20 flex items-center" style="left: calc(var(--mu) * 38); bottom: calc(var(--mu) * 18);">
+                <div class="flex flex-col items-center justify-center rounded-full border-[1.5px] border-white bg-[#eaa5dd]/95 text-white shadow-[0_3px_10px_rgba(91,57,147,0.2)]" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);">
+                  <span data-i18n="agePrefix" class="font-playfair font-medium" style="font-size: calc(var(--mu) * 11.5); line-height: 1;">Umur</span>
+                  <span class="font-playfair font-medium text-shadow-age" style="font-size: calc(var(--mu) * 26); line-height: 0.92;">40</span>
+                </div>
+                <div class="flex items-center justify-center rounded-full bg-white/95 text-[#603d99] shadow-sm" style="margin-left: calc(var(--mu) * -10); margin-top: calc(var(--mu) * -18); width: calc(var(--mu) * 46); height: calc(var(--mu) * 46);">
+                  <span data-i18n="age40Tag" class="font-poppins font-medium" style="font-size: calc(var(--mu) * 9.5);">Support</span>
+                </div>
               </div>
-              <div class="-ml-2 -mt-5 flex h-11 w-11 items-center justify-center rounded-full bg-white/95 text-[9.5px] font-medium text-[#603d99] shadow">
-                <span data-i18n="age30Tag">Protect</span>
+            </div>
+
+            <!-- Age 50 -->
+            <div class="relative -ml-[6%] w-[53%] shrink-0">
+              <img
+                src="assets/mobile/age-50.png"
+                alt="Umur 50 Healthy Aging"
+                class="age-tile-br block w-full object-cover object-top"
+                style="aspect-ratio: 4/4.75;"
+              />
+              <!-- Badge Pair 50 -->
+              <div class="absolute z-20 flex items-center" style="left: calc(var(--mu) * 34); bottom: calc(var(--mu) * 18);">
+                <div class="flex flex-col items-center justify-center rounded-full border-[1.5px] border-white bg-[#eaa5dd]/95 text-white shadow-[0_3px_10px_rgba(91,57,147,0.2)]" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);">
+                  <span data-i18n="agePrefix" class="font-playfair font-medium" style="font-size: calc(var(--mu) * 11.5); line-height: 1;">Umur</span>
+                  <span class="font-playfair font-medium text-shadow-age" style="font-size: calc(var(--mu) * 26); line-height: 0.92;">50</span>
+                </div>
+                <div class="flex items-center justify-center rounded-full bg-white/95 text-center text-[#603d99] shadow-sm" style="margin-left: calc(var(--mu) * -10); margin-top: calc(var(--mu) * -18); width: calc(var(--mu) * 46); height: calc(var(--mu) * 46);">
+                  <span data-i18n-html="age50TagHtml" class="font-poppins font-medium leading-tight" style="font-size: calc(var(--mu) * 8.8);">Healthy<br>Aging</span>
+                </div>
               </div>
             </div>
           </div>
-          <!-- Age 40 -->
-          <div class="relative overflow-hidden rounded-2xl shadow-sm">
-            <img src="assets/mobile/age-40.png" alt="Age 40 Support" class="aspect-[4/4.6] w-full object-cover object-top" />
-            <div class="absolute bottom-2 left-2 flex items-center">
-              <div class="flex h-14 w-14 flex-col items-center justify-center rounded-full border-2 border-white bg-[#eaa5dd] text-white shadow">
-                <span data-i18n="agePrefix" class="font-playfair text-[10px] leading-none">Umur</span>
-                <span class="font-playfair text-[26px] font-medium leading-none">40</span>
-              </div>
-              <div class="-ml-2 -mt-5 flex h-11 w-11 items-center justify-center rounded-full bg-white/95 text-[9.5px] font-medium text-[#603d99] shadow">
-                <span data-i18n="age40Tag">Support</span>
-              </div>
-            </div>
-          </div>
-          <!-- Age 50 -->
-          <div class="relative overflow-hidden rounded-2xl shadow-sm">
-            <img src="assets/mobile/age-50.png" alt="Age 50 Healthy Aging" class="aspect-[4/4.6] w-full object-cover object-top" />
-            <div class="absolute bottom-2 left-2 flex items-center">
-              <div class="flex h-14 w-14 flex-col items-center justify-center rounded-full border-2 border-white bg-[#eaa5dd] text-white shadow">
-                <span data-i18n="agePrefix" class="font-playfair text-[10px] leading-none">Umur</span>
-                <span class="font-playfair text-[26px] font-medium leading-none">50</span>
-              </div>
-              <div class="-ml-2 -mt-5 flex h-11 w-11 items-center justify-center rounded-full bg-white/95 text-center text-[9px] font-medium leading-tight text-[#603d99] shadow">
-                <span data-i18n-html="age50TagHtml">Healthy<br>Aging</span>
-              </div>
-            </div>
-          </div>
+
+          <!-- Bottom soft mist wave -->
+          <img
+            src="assets/figma/80caeeec9d7ff722.png"
+            alt=""
+            class="pointer-events-none absolute left-0 z-20 w-full object-cover opacity-90"
+            style="bottom: calc(var(--mu) * -28); height: calc(var(--mu) * 62);"
+          />
         </div>
 
-        <h3 data-i18n-html="ageBottomMobileHtml" class="text-brand-gradient font-playfair mt-6 text-[24px] font-bold leading-snug">
+        <h3
+          data-i18n-html="ageBottomMobileHtml"
+          class="text-brand-gradient font-playfair relative z-20 font-bold"
+          style="margin-top: calc(var(--mu) * 22); padding-left: calc(var(--mu) * 20); padding-right: calc(var(--mu) * 20); font-size: calc(var(--mu) * 24.5); line-height: 1.2; letter-spacing: calc(var(--mu) * -0.5);"
+        >
           Itulah Mengapa Perawatan<br>Kulit Tidak Hanya<br>Terbatas pada Skincare!
         </h3>
       </section>
 
       <!-- MOBILE SECTION 4: WHEN BEAUTY MEETS VEGAN LIFESTYLE -->
-      <section id="vegan-mobile" class="mobile-lavender-surface px-5 py-8 text-center">
-        <h2 class="text-brand-gradient font-playfair text-[32px] font-semibold leading-tight">
+      <section id="vegan-mobile" class="mobile-lavender-surface relative overflow-hidden text-center" style="padding-top: calc(var(--mu) * 26); padding-bottom: calc(var(--mu) * 34);">
+        <h2
+          class="text-brand-gradient font-playfair font-semibold"
+          style="padding-left: calc(var(--mu) * 18); padding-right: calc(var(--mu) * 18); font-size: calc(var(--mu) * 34); line-height: 1.12; letter-spacing: calc(var(--mu) * -0.8);"
+        >
           <span class="block" data-i18n-html="veganTitleLine1"><span class="italic font-normal">When</span> Beauty</span>
           <span class="block" data-i18n-html="veganTitleMobileLine2"><span class="italic font-normal">Meets </span>Vegan Lifestyle</span>
         </h2>
 
-        <!-- Glass & Box Photo -->
-        <div class="relative mx-auto mt-5 overflow-hidden rounded-2xl shadow-sm">
-          <img src="assets/mobile/vegan-table.png" alt="Vegan Collagen Drink" class="w-full object-cover" />
-          <img src="assets/figma/6ad03d032af14e8c.png" alt="Glucola RegenerAge II" class="pointer-events-none absolute bottom-1 right-1 w-[56%] drop-shadow-lg" />
+        <!-- Full-Bleed Sunlit Glass & Product Box Photo -->
+        <div class="relative w-full" style="margin-top: calc(var(--mu) * 10);">
+          <img
+            src="assets/mobile/vegan-table.png"
+            alt="Vegan Collagen Drink"
+            class="soft-fade-y pointer-events-none block w-full object-cover"
+          />
+          <img
+            src="assets/figma/6ad03d032af14e8c.png"
+            alt="Glucola RegenerAge II"
+            class="pointer-events-none absolute drop-shadow-[0_8px_16px_rgba(91,57,147,0.16)]"
+            style="right: calc(var(--mu) * 12); bottom: calc(var(--mu) * 18); width: calc(var(--mu) * 214);"
+          />
         </div>
 
-        <p data-i18n="veganPara1" class="font-poppins mt-5 text-[13.5px] font-medium leading-relaxed text-[#603d99]">
-          Pilihan hidup vegetarian atau vegan dan alergi terhadap ikan bukan penghalang untuk tetap merawat kecantikan dari dalam.
-        </p>
-        <p data-i18n-html="veganPara2Html" class="font-poppins mt-3 text-[13.5px] font-medium leading-relaxed text-[#603d99]">
-          Glucola RegenerAge II hadir dengan <strong class="font-extrabold">komposisi bahan vegan friendly</strong> dengan menggunakan kombinasi <strong class="font-extrabold">Collagen berbasis tumbuhan.</strong>
-        </p>
+        <div style="padding-left: calc(var(--mu) * 22); padding-right: calc(var(--mu) * 22);">
+          <p
+            data-i18n="veganPara1Mobile"
+            class="font-poppins font-medium text-[#603d99]"
+            style="margin-top: calc(var(--mu) * 12); font-size: calc(var(--mu) * 13); line-height: 1.48;"
+          >
+            Pilihan hidup vegetarian atau vegan dan alergi terhadap ikan bukan penghalang untuk tetap merawat kecantikan dari dalam.
+          </p>
+          <p
+            data-i18n-html="veganPara2MobileHtml"
+            class="font-poppins font-medium text-[#603d99]"
+            style="margin-top: calc(var(--mu) * 12); font-size: calc(var(--mu) * 13); line-height: 1.48;"
+          >
+            Glucola RegenerAge II hadir dengan komposisi bahan <strong class="font-bold">vegan friendly</strong> menggunakan kombinasi <strong class="font-bold">kolagen berbasis tumbuhan.</strong>
+          </p>
 
-        <ul class="mx-auto mt-5 flex max-w-[320px] flex-col gap-2.5 text-left">
-          <li class="flex items-center gap-2.5">
-            <img src="assets/figma/9f92e24bb636346a.png" alt="" class="h-5 w-5 shrink-0 object-contain" />
-            <span data-i18n="veganCheck1" class="font-poppins text-[14px] font-semibold text-[#603d99]">Bantu kurangi tanda penuaan</span>
-          </li>
-          <li class="flex items-center gap-2.5">
-            <img src="assets/figma/9f92e24bb636346a.png" alt="" class="h-5 w-5 shrink-0 object-contain" />
-            <span data-i18n="veganCheck2" class="font-poppins text-[14px] font-semibold text-[#603d99]">Bantu cerahkan kulit kusam</span>
-          </li>
-          <li class="flex items-center gap-2.5">
-            <img src="assets/figma/9f92e24bb636346a.png" alt="" class="h-5 w-5 shrink-0 object-contain" />
-            <span data-i18n="veganCheck3" class="font-poppins text-[14px] font-semibold text-[#603d99]">Perlindungan antioksidan tubuh</span>
-          </li>
-        </ul>
+          <!-- 3 Crisp Green Checkmark Items matching Figma Mobile -->
+          <ul class="mx-auto flex flex-col text-left" style="margin-top: calc(var(--mu) * 20); max-width: calc(var(--mu) * 320); gap: calc(var(--mu) * 10);">
+            <li class="flex items-center" style="gap: calc(var(--mu) * 10);">
+              <svg class="shrink-0" style="width: calc(var(--mu) * 16); height: calc(var(--mu) * 16);" viewBox="0 0 20 20" fill="none" stroke="#5b9a47" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10.5L8.2 14.5L16.5 5.5" />
+              </svg>
+              <span data-i18n="veganCheck1Mobile" class="font-poppins font-bold text-[#603d99]" style="font-size: calc(var(--mu) * 13.5); line-height: 1.25;">Bantu kurangi tanda penuaan</span>
+            </li>
+            <li class="flex items-center" style="gap: calc(var(--mu) * 10);">
+              <svg class="shrink-0" style="width: calc(var(--mu) * 16); height: calc(var(--mu) * 16);" viewBox="0 0 20 20" fill="none" stroke="#5b9a47" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10.5L8.2 14.5L16.5 5.5" />
+              </svg>
+              <span data-i18n="veganCheck2Mobile" class="font-poppins font-bold text-[#603d99]" style="font-size: calc(var(--mu) * 13.5); line-height: 1.25;">Bantu cerahkan kulit kusam</span>
+            </li>
+            <li class="flex items-center" style="gap: calc(var(--mu) * 10);">
+              <svg class="shrink-0" style="width: calc(var(--mu) * 16); height: calc(var(--mu) * 16);" viewBox="0 0 20 20" fill="none" stroke="#5b9a47" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10.5L8.2 14.5L16.5 5.5" />
+              </svg>
+              <span data-i18n="veganCheck3Mobile" class="font-poppins font-bold text-[#603d99]" style="font-size: calc(var(--mu) * 13.5); line-height: 1.25;">Perlindungan antioksidan tubuh</span>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <!-- MOBILE SECTION 5: WHY CHOOSE GLUCOLA REGENERAGE II? -->
-      <section class="relative bg-gradient-to-b from-[#faf6fe] via-[#f4ebfb] to-[#f8f3fd] px-5 py-8">
-        <p data-i18n="whyEyebrow" class="font-poppins text-center text-sm font-medium text-[#603d99]">Mengapa Memilih</p>
-        <img src="assets/mobile/why-center.png" alt="Glucola RegenerAge II Blackcurrant" class="mx-auto mt-1 w-full max-w-[330px] rounded-2xl object-contain mix-blend-multiply" />
+      <section class="mobile-why-surface relative overflow-hidden" style="padding-top: calc(var(--mu) * 26); padding-bottom: calc(var(--mu) * 34);">
+        <p
+          data-i18n="whyEyebrowMobile"
+          class="font-poppins text-center font-normal text-[#603d99]"
+          style="font-size: calc(var(--mu) * 15); line-height: 1.2;"
+        >
+          Mengapa memilih
+        </p>
 
-        <!-- 6 Stacked Benefit Cards -->
-        <div class="mt-5 flex flex-col gap-4">
+        <!-- Full-Bleed Stylized Brand Title & Blackcurrant Splash -->
+        <div class="relative w-full" style="margin-top: calc(var(--mu) * 2);">
+          <img
+            src="assets/mobile/why-center.png"
+            alt="Glucola RegenerAge II Blackcurrant Splash"
+            class="soft-fade-y pointer-events-none mx-auto block w-full object-contain"
+          />
+        </div>
+
+        <!-- 6 Stacked Benefit Cards matching Figma Mobile -->
+        <div
+          class="flex flex-col"
+          style="margin-top: calc(var(--mu) * 14); padding-left: calc(var(--mu) * 20); padding-right: calc(var(--mu) * 20); gap: calc(var(--mu) * 18);"
+        >
           <!-- Benefit 1 -->
-          <article class="relative pt-2 pl-3">
-            <div class="why-card-shadow overflow-hidden rounded-2xl bg-white">
-              <div class="bg-gradient-to-t from-[#a881e7] to-[#e5d5ef] py-2.5 pl-14 pr-4">
-                <h3 data-i18n="why1Title" class="font-poppins text-[14.5px] font-bold text-white text-shadow-white-bar">Vegetable Collagen</h3>
+          <article class="relative" style="padding-left: calc(var(--mu) * 10); padding-top: calc(var(--mu) * 6);">
+            <div class="mobile-why-card overflow-hidden bg-white" style="border-radius: calc(var(--mu) * 14);">
+              <div class="flex items-center bg-gradient-to-b from-[#e6d5f2] via-[#c7a5eb] to-[#a780e6]" style="height: calc(var(--mu) * 36); padding-left: calc(var(--mu) * 54); padding-right: calc(var(--mu) * 14);">
+                <h3 data-i18n="why1TitleMobile" class="font-poppins font-bold text-white text-shadow-white-bar" style="font-size: calc(var(--mu) * 14.2); line-height: 1.1;">Vegetable Collagen</h3>
               </div>
-              <p data-i18n="why1Desc" class="font-poppins px-4 py-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">Mengandung zat Collagen yang berasal dari tumbuhan, vegan-friendly &amp; hypoallergenic</p>
+              <p data-i18n="why1DescMobile" class="font-poppins font-medium text-[#603d99]" style="padding: calc(var(--mu) * 13) calc(var(--mu) * 16) calc(var(--mu) * 14) calc(var(--mu) * 20); font-size: calc(var(--mu) * 12.6); line-height: 1.42;">Mengandung kolagen yang berasal dari tumbuhan, vegan-friendly dan hypoallergenic.</p>
             </div>
-            <div class="absolute left-0 top-0 flex h-14 w-14 items-center justify-center">
-              <img src="assets/figma/6a4754a6ad26b7e1.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/6194643b7e531d19.svg" alt="" class="icon-flip-y relative h-7 w-7 object-contain" />
+            <div class="mobile-why-icon-ring absolute left-0 top-0 flex items-center justify-center rounded-full bg-white" style="width: calc(var(--mu) * 54); height: calc(var(--mu) * 54);">
+              <img src="assets/figma/6194643b7e531d19.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 32); height: calc(var(--mu) * 32);" />
             </div>
           </article>
 
           <!-- Benefit 2 -->
-          <article class="relative pt-2 pl-3">
-            <div class="why-card-shadow overflow-hidden rounded-2xl bg-white">
-              <div class="bg-gradient-to-t from-[#a881e7] to-[#e5d5ef] py-2.5 pl-14 pr-4">
-                <h3 data-i18n="why2Title" class="font-poppins text-[14.5px] font-bold text-white text-shadow-white-bar">‘Skincare’ yang Diminum</h3>
+          <article class="relative" style="padding-left: calc(var(--mu) * 10); padding-top: calc(var(--mu) * 6);">
+            <div class="mobile-why-card overflow-hidden bg-white" style="border-radius: calc(var(--mu) * 14);">
+              <div class="flex items-center bg-gradient-to-b from-[#e6d5f2] via-[#c7a5eb] to-[#a780e6]" style="height: calc(var(--mu) * 36); padding-left: calc(var(--mu) * 54); padding-right: calc(var(--mu) * 14);">
+                <h3 data-i18n="why2TitleMobile" class="font-poppins font-bold text-white text-shadow-white-bar" style="font-size: calc(var(--mu) * 14.2); line-height: 1.1;">“Skincare” yang Diminum</h3>
               </div>
-              <p data-i18n="why2Desc" class="font-poppins px-4 py-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">Supplemen pendukung skincare dengan menutrisi kulit dari dalam tubuh yang aman dikonsumsi setiap hari.</p>
+              <p data-i18n="why2DescMobile" class="font-poppins font-medium text-[#603d99]" style="padding: calc(var(--mu) * 13) calc(var(--mu) * 16) calc(var(--mu) * 14) calc(var(--mu) * 20); font-size: calc(var(--mu) * 12.6); line-height: 1.42;">Suplemen pendukung skincare dengan menutrisi kulit dari dalam tubuh yang aman dikonsumsi setiap hari.</p>
             </div>
-            <div class="absolute left-0 top-0 flex h-14 w-14 items-center justify-center">
-              <img src="assets/figma/6f9950d47440f997.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/9b149854702819c2.svg" alt="" class="icon-flip-y relative h-7 w-7 object-contain" />
+            <div class="mobile-why-icon-ring absolute left-0 top-0 flex items-center justify-center rounded-full bg-white" style="width: calc(var(--mu) * 54); height: calc(var(--mu) * 54);">
+              <img src="assets/figma/9b149854702819c2.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 30); height: calc(var(--mu) * 30);" />
             </div>
           </article>
 
           <!-- Benefit 3 -->
-          <article class="relative pt-2 pl-3">
-            <div class="why-card-shadow overflow-hidden rounded-2xl bg-white">
-              <div class="bg-gradient-to-t from-[#a881e7] to-[#e5d5ef] py-2.5 pl-14 pr-4">
-                <h3 data-i18n="why3Title" class="font-poppins text-[14.5px] font-bold text-white text-shadow-white-bar">Antioxidant Support</h3>
+          <article class="relative" style="padding-left: calc(var(--mu) * 10); padding-top: calc(var(--mu) * 6);">
+            <div class="mobile-why-card overflow-hidden bg-white" style="border-radius: calc(var(--mu) * 14);">
+              <div class="flex items-center bg-gradient-to-b from-[#e6d5f2] via-[#c7a5eb] to-[#a780e6]" style="height: calc(var(--mu) * 36); padding-left: calc(var(--mu) * 54); padding-right: calc(var(--mu) * 14);">
+                <h3 data-i18n="why3TitleMobile" class="font-poppins font-bold text-white text-shadow-white-bar" style="font-size: calc(var(--mu) * 14.2); line-height: 1.1;">Antioxidant Support</h3>
               </div>
-              <p data-i18n="why3Desc" class="font-poppins px-4 py-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">Mengandung kombinasi bahan antioxidant untuk bantu lindungi sel dari radikal bebas.</p>
+              <p data-i18n="why3DescMobile" class="font-poppins font-medium text-[#603d99]" style="padding: calc(var(--mu) * 13) calc(var(--mu) * 16) calc(var(--mu) * 14) calc(var(--mu) * 20); font-size: calc(var(--mu) * 12.6); line-height: 1.42;">Mengandung kombinasi bahan antioksidan untuk membantu melindungi sel dari radikal bebas.</p>
             </div>
-            <div class="absolute left-0 top-0 flex h-14 w-14 items-center justify-center">
-              <img src="assets/figma/6a4754a6ad26b7e1.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/aa97ecc72589cd53.svg" alt="" class="icon-flip-y relative h-7 w-7 object-contain" />
+            <div class="mobile-why-icon-ring absolute left-0 top-0 flex items-center justify-center rounded-full bg-white" style="width: calc(var(--mu) * 54); height: calc(var(--mu) * 54);">
+              <img src="assets/figma/aa97ecc72589cd53.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 32); height: calc(var(--mu) * 32);" />
             </div>
           </article>
 
           <!-- Benefit 4 -->
-          <article class="relative pt-2 pl-3">
-            <div class="why-card-shadow overflow-hidden rounded-2xl bg-white">
-              <div class="bg-gradient-to-t from-[#a881e7] to-[#e5d5ef] py-2.5 pl-14 pr-4">
-                <h3 data-i18n="why4Title" class="font-poppins text-[14.5px] font-bold text-white text-shadow-white-bar">Rasa yang menyegarkan</h3>
+          <article class="relative" style="padding-left: calc(var(--mu) * 10); padding-top: calc(var(--mu) * 6);">
+            <div class="mobile-why-card overflow-hidden bg-white" style="border-radius: calc(var(--mu) * 14);">
+              <div class="flex items-center bg-gradient-to-b from-[#e6d5f2] via-[#c7a5eb] to-[#a780e6]" style="height: calc(var(--mu) * 36); padding-left: calc(var(--mu) * 54); padding-right: calc(var(--mu) * 14);">
+                <h3 data-i18n="why4TitleMobile" class="font-poppins font-bold text-white text-shadow-white-bar" style="font-size: calc(var(--mu) * 14.2); line-height: 1.1;">Rasa yang Menyegarkan</h3>
               </div>
-              <p data-i18n="why4Desc" class="font-poppins px-4 py-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">Dengan rasa Blackcurrant yang segar, rutinitas minum Glucola RegenerAge II jadi menyenangkan.</p>
+              <p data-i18n="why4DescMobile" class="font-poppins font-medium text-[#603d99]" style="padding: calc(var(--mu) * 13) calc(var(--mu) * 16) calc(var(--mu) * 14) calc(var(--mu) * 20); font-size: calc(var(--mu) * 12.6); line-height: 1.42;">Dengan rasa blackcurrant yang segar, rutinitas minum Glucola RegenerAge II jadi menyenangkan.</p>
             </div>
-            <div class="absolute left-0 top-0 flex h-14 w-14 items-center justify-center">
-              <img src="assets/figma/58b78e09b8d51bb8.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/bee81b76f2dc7f33.svg" alt="" class="icon-flip-y relative h-7 w-6 object-contain" />
+            <div class="mobile-why-icon-ring absolute left-0 top-0 flex items-center justify-center rounded-full bg-white" style="width: calc(var(--mu) * 54); height: calc(var(--mu) * 54);">
+              <img src="assets/figma/bee81b76f2dc7f33.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 26); height: calc(var(--mu) * 30);" />
             </div>
           </article>
 
           <!-- Benefit 5 -->
-          <article class="relative pt-2 pl-3">
-            <div class="why-card-shadow overflow-hidden rounded-2xl bg-white">
-              <div class="bg-gradient-to-t from-[#a881e7] to-[#e5d5ef] py-2.5 pl-14 pr-4">
-                <h3 data-i18n="why5Title" class="font-poppins text-[14.5px] font-bold text-white text-shadow-white-bar">Gula alami nol kalori</h3>
+          <article class="relative" style="padding-left: calc(var(--mu) * 10); padding-top: calc(var(--mu) * 6);">
+            <div class="mobile-why-card overflow-hidden bg-white" style="border-radius: calc(var(--mu) * 14);">
+              <div class="flex items-center bg-gradient-to-b from-[#e6d5f2] via-[#c7a5eb] to-[#a780e6]" style="height: calc(var(--mu) * 36); padding-left: calc(var(--mu) * 54); padding-right: calc(var(--mu) * 14);">
+                <h3 data-i18n="why5TitleMobile" class="font-poppins font-bold text-white text-shadow-white-bar" style="font-size: calc(var(--mu) * 14.2); line-height: 1.1;">Gula Alami Nol Kalori</h3>
               </div>
-              <p data-i18n="why5Desc" class="font-poppins px-4 py-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">Menggunakan zat pemanis dari Stevia, sehingga kalori tetap rendah</p>
+              <p data-i18n="why5DescMobile" class="font-poppins font-medium text-[#603d99]" style="padding: calc(var(--mu) * 13) calc(var(--mu) * 16) calc(var(--mu) * 14) calc(var(--mu) * 20); font-size: calc(var(--mu) * 12.6); line-height: 1.42;">Menggunakan pemanis dari stevia sehingga kalori tetap rendah.</p>
             </div>
-            <div class="absolute left-0 top-0 flex h-14 w-14 items-center justify-center">
-              <img src="assets/figma/6f9950d47440f997.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/a38a759200c4f7b0.svg" alt="" class="icon-flip-y relative h-7 w-6 object-contain" />
+            <div class="mobile-why-icon-ring absolute left-0 top-0 flex items-center justify-center rounded-full bg-white" style="width: calc(var(--mu) * 54); height: calc(var(--mu) * 54);">
+              <img src="assets/figma/a38a759200c4f7b0.svg" alt="" class="icon-flip-y object-contain" style="width: calc(var(--mu) * 27); height: calc(var(--mu) * 32);" />
             </div>
           </article>
 
           <!-- Benefit 6 -->
-          <article class="relative pt-2 pl-3">
-            <div class="why-card-shadow overflow-hidden rounded-2xl bg-white">
-              <div class="bg-gradient-to-t from-[#a881e7] to-[#e5d5ef] py-2.5 pl-14 pr-4">
-                <h3 data-i18n="why6Title" class="font-poppins text-[14.5px] font-bold text-white text-shadow-white-bar">Sertifikasi Halal &amp; BPOM</h3>
+          <article class="relative" style="padding-left: calc(var(--mu) * 10); padding-top: calc(var(--mu) * 6);">
+            <div class="mobile-why-card overflow-hidden bg-white" style="border-radius: calc(var(--mu) * 14);">
+              <div class="flex items-center bg-gradient-to-b from-[#e6d5f2] via-[#c7a5eb] to-[#a780e6]" style="height: calc(var(--mu) * 36); padding-left: calc(var(--mu) * 54); padding-right: calc(var(--mu) * 14);">
+                <h3 data-i18n="why6TitleMobile" class="font-poppins font-bold text-white text-shadow-white-bar" style="font-size: calc(var(--mu) * 14.2); line-height: 1.1;">Sertifikasi Halal &amp; BPOM</h3>
               </div>
-              <p data-i18n="why6Desc" class="font-poppins px-4 py-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">Glucola RegenerAge II telah bersertifikasi Halal MUI dan lolos uji BPOM RI.</p>
+              <p data-i18n="why6DescMobile" class="font-poppins font-medium text-[#603d99]" style="padding: calc(var(--mu) * 13) calc(var(--mu) * 16) calc(var(--mu) * 14) calc(var(--mu) * 20); font-size: calc(var(--mu) * 12.6); line-height: 1.42;">Glucola RegenerAge II telah bersertifikasi Halal MUI dan lolos uji BPOM RI.</p>
             </div>
-            <div class="absolute left-0 top-0 flex h-14 w-14 items-center justify-center">
-              <img src="assets/figma/6a4754a6ad26b7e1.svg" alt="" class="absolute inset-0 h-full w-full" />
-              <img src="assets/figma/6d68b9b93a311ef7.svg" alt="" class="relative h-7 w-9 object-contain" />
+            <div class="mobile-why-icon-ring absolute left-0 top-0 flex items-center justify-center rounded-full bg-white" style="width: calc(var(--mu) * 54); height: calc(var(--mu) * 54);">
+              <img src="assets/figma/6d68b9b93a311ef7.svg" alt="" class="object-contain" style="width: calc(var(--mu) * 38); height: calc(var(--mu) * 28);" />
             </div>
           </article>
         </div>
       </section>
 
       <!-- MOBILE SECTION 6: 8 ACTIVE INGREDIENTS -->
-      <section class="mobile-lavender-surface px-5 py-9">
-        <p data-i18n="ingEyebrow" class="font-poppins text-center text-[11px] font-semibold uppercase tracking-[0.2em] text-[#603d99]">
-          Dengan Kebaikan dari
+      <section class="mobile-lavender-surface relative overflow-hidden" style="padding-top: calc(var(--mu) * 26); padding-bottom: calc(var(--mu) * 30);">
+        <p
+          data-i18n="ingEyebrowMobile"
+          class="font-poppins text-center font-semibold uppercase text-[#603d99]"
+          style="font-size: calc(var(--mu) * 11); letter-spacing: 0.22em;"
+        >
+          DENGAN KEBAIKAN DARI
         </p>
-        <h2 data-i18n-html="ingMobileTitleHtml" class="text-brand-gradient-v font-playfair mt-1.5 text-center text-[32px] font-semibold leading-tight">
+        <h2
+          data-i18n-html="ingMobileTitleHtml"
+          class="text-brand-gradient-v font-playfair text-center font-medium"
+          style="margin-top: calc(var(--mu) * 8); font-size: calc(var(--mu) * 34); line-height: 1.12; letter-spacing: calc(var(--mu) * -0.6);"
+        >
           Komposisi<br>8 Bahan Aktif
         </h2>
 
-        <!-- Center Product Box on Podium -->
-        <img src="assets/mobile/ing-podium-box.png" alt="Glucola RegenerAge II Box" class="mx-auto mt-4 w-full max-w-[340px] rounded-2xl object-contain" />
+        <!-- Product Box on Glowing Podium (Seamless edge feathering) -->
+        <div class="relative mx-auto" style="margin-top: calc(var(--mu) * 14); width: calc(var(--mu) * 356);">
+          <img
+            src="assets/mobile/ing-podium-box.png"
+            alt="Glucola RegenerAge II Box"
+            class="soft-fade-edges pointer-events-none block w-full object-contain"
+          />
+        </div>
 
         <!-- 8 Ingredients Vertical List -->
-        <div class="mt-6 flex flex-col divide-y divide-[#e5d5ef]/80">
-          <div class="flex items-center gap-3.5 py-3.5">
-            <img src="assets/mobile/ing-soy.png" alt="Soy Oligopeptide" class="h-14 w-14 shrink-0 rounded-full object-cover shadow-sm ring-2 ring-white" />
+        <div
+          class="flex flex-col divide-y divide-[#e4d7f3]"
+          style="margin-top: calc(var(--mu) * 16); padding-left: calc(var(--mu) * 22); padding-right: calc(var(--mu) * 22);"
+        >
+          <div class="flex items-center" style="gap: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 14); padding-bottom: calc(var(--mu) * 14);">
+            <img src="assets/mobile/ing-soy.png" alt="Soy Oligopeptide" class="shrink-0 rounded-full object-cover shadow-[0_2px_8px_rgba(91,57,147,0.14)] ring-2 ring-white" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);" />
             <div class="flex-1">
-              <h3 data-i18n="ing1Title" class="font-poppins text-[14.5px] font-semibold text-[#514090]">Soy Oligopeptide</h3>
-              <div class="my-1 h-[1.5px] w-full bg-[#d5deee]"></div>
-              <p data-i18n="ing1Desc" class="font-poppins text-[12px] font-medium leading-snug text-[#603d99]">Meratakan dan menghaluskan warna kulit.</p>
+              <h3 data-i18n="ing1TitleMobile" class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 14); line-height: 1.2;">Soy Oligopeptide</h3>
+              <div class="bg-[#cbb8e8]" style="margin: calc(var(--mu) * 5) 0; height: 1px;"></div>
+              <p data-i18n="ing1DescMobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.4;">Meratakan dan menghaluskan warna kulit.</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-3.5 py-3.5">
-            <img src="assets/mobile/ing-beet.png" alt="Red Beet Powder" class="h-14 w-14 shrink-0 rounded-full object-cover shadow-sm ring-2 ring-white" />
+          <div class="flex items-center" style="gap: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 14); padding-bottom: calc(var(--mu) * 14);">
+            <img src="assets/mobile/ing-beet.png" alt="Red Beet Powder" class="shrink-0 rounded-full object-cover shadow-[0_2px_8px_rgba(91,57,147,0.14)] ring-2 ring-white" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);" />
             <div class="flex-1">
-              <h3 data-i18n="ing2Title" class="font-poppins text-[14.5px] font-semibold text-[#514090]">Red Beet Powder</h3>
-              <div class="my-1 h-[1.5px] w-full bg-[#d5deee]"></div>
-              <p data-i18n="ing2Desc" class="font-poppins text-[12px] font-medium leading-snug text-[#603d99]">Bahan antioksidan alami dan antiinflamasi.</p>
+              <h3 data-i18n="ing2TitleMobile" class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 14); line-height: 1.2;">Red Beet Powder</h3>
+              <div class="bg-[#cbb8e8]" style="margin: calc(var(--mu) * 5) 0; height: 1px;"></div>
+              <p data-i18n="ing2DescMobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.4;">Bahan antioksidan alami dan antiinflamasi.</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-3.5 py-3.5">
-            <img src="assets/mobile/ing-collagen.png" alt="Vegetable Collagen" class="h-14 w-14 shrink-0 rounded-full object-cover shadow-sm ring-2 ring-white" />
+          <div class="flex items-center" style="gap: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 14); padding-bottom: calc(var(--mu) * 14);">
+            <img src="assets/mobile/ing-collagen.png" alt="Vegetable Collagen" class="shrink-0 rounded-full object-cover shadow-[0_2px_8px_rgba(91,57,147,0.14)] ring-2 ring-white" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);" />
             <div class="flex-1">
-              <h3 data-i18n="ing3Title" class="font-poppins text-[14.5px] font-semibold text-[#514090]">Vegetable Collagen</h3>
-              <div class="my-1 h-[1.5px] w-full bg-[#d5deee]"></div>
-              <p data-i18n="ing3Desc" class="font-poppins text-[12px] font-medium leading-snug text-[#603d99]">Kolagen berbasis tumbuhan yang aman untuk vegan maupun yang alergi ikan.</p>
+              <h3 data-i18n="ing3TitleMobile" class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 14); line-height: 1.2;">Vegetable Collagen</h3>
+              <div class="bg-[#cbb8e8]" style="margin: calc(var(--mu) * 5) 0; height: 1px;"></div>
+              <p data-i18n="ing3DescMobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.4;">Kolagen berbasis tumbuhan yang aman untuk vegan maupun yang alergi ikan.</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-3.5 py-3.5">
-            <img src="assets/mobile/ing-algae.png" alt="Algae" class="h-14 w-14 shrink-0 rounded-full object-cover shadow-sm ring-2 ring-white" />
+          <div class="flex items-center" style="gap: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 14); padding-bottom: calc(var(--mu) * 14);">
+            <img src="assets/mobile/ing-algae.png" alt="Algae" class="shrink-0 rounded-full object-cover shadow-[0_2px_8px_rgba(91,57,147,0.14)] ring-2 ring-white" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);" />
             <div class="flex-1">
-              <h3 data-i18n="ing4Title" class="font-poppins text-[14.5px] font-semibold text-[#514090]">Algae</h3>
-              <div class="my-1 h-[1.5px] w-full bg-[#d5deee]"></div>
-              <p data-i18n="ing4Desc" class="font-poppins text-[12px] font-medium leading-snug text-[#603d99]">Menghidrasi dan melembapkan kulit.</p>
+              <h3 data-i18n="ing4TitleMobile" class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 14); line-height: 1.2;">Algae</h3>
+              <div class="bg-[#cbb8e8]" style="margin: calc(var(--mu) * 5) 0; height: 1px;"></div>
+              <p data-i18n="ing4DescMobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.4;">Menghidrasi dan melembapkan kulit.</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-3.5 py-3.5">
-            <img src="assets/mobile/ing-blackcurrant.png" alt="Blackcurrant Powder" class="h-14 w-14 shrink-0 rounded-full object-cover shadow-sm ring-2 ring-white" />
+          <div class="flex items-center" style="gap: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 14); padding-bottom: calc(var(--mu) * 14);">
+            <img src="assets/mobile/ing-blackcurrant.png" alt="Blackcurrant Powder" class="shrink-0 rounded-full object-cover shadow-[0_2px_8px_rgba(91,57,147,0.14)] ring-2 ring-white" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);" />
             <div class="flex-1">
-              <h3 data-i18n="ing5Title" class="font-poppins text-[14.5px] font-semibold text-[#514090]">Blackcurrant Powder</h3>
-              <div class="my-1 h-[1.5px] w-full bg-[#d5deee]"></div>
-              <p data-i18n="ing5Desc" class="font-poppins text-[12px] font-medium leading-snug text-[#603d99]">Memberi rasa berry yang menyegarkan, membantu mengatasi jerawat dan mengurangi produksi sebum.</p>
+              <h3 data-i18n="ing5TitleMobile" class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 14); line-height: 1.2;">Blackcurrant Powder</h3>
+              <div class="bg-[#cbb8e8]" style="margin: calc(var(--mu) * 5) 0; height: 1px;"></div>
+              <p data-i18n="ing5DescMobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.4;">Memberi rasa berry yang menyegarkan, membantu mengatasi jerawat dan mengurangi produksi sebum.</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-3.5 py-3.5">
-            <img src="assets/mobile/ing-ascorbic.png" alt="Asam Askorbat" class="h-14 w-14 shrink-0 rounded-full object-cover shadow-sm ring-2 ring-white" />
+          <div class="flex items-center" style="gap: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 14); padding-bottom: calc(var(--mu) * 14);">
+            <img src="assets/mobile/ing-ascorbic.png" alt="Asam Askorbat" class="shrink-0 rounded-full object-cover shadow-[0_2px_8px_rgba(91,57,147,0.14)] ring-2 ring-white" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);" />
             <div class="flex-1">
-              <h3 data-i18n="ing6Title" class="font-poppins text-[14.5px] font-semibold text-[#514090]">Asam Askorbat</h3>
-              <div class="my-1 h-[1.5px] w-full bg-[#d5deee]"></div>
-              <p data-i18n="ing6Desc" class="font-poppins text-[12px] font-medium leading-snug text-[#603d99]">Antioksidan untuk membantu melindungi tubuh dari radikal bebas.</p>
+              <h3 data-i18n="ing6TitleMobile" class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 14); line-height: 1.2;">Asam Askorbat</h3>
+              <div class="bg-[#cbb8e8]" style="margin: calc(var(--mu) * 5) 0; height: 1px;"></div>
+              <p data-i18n="ing6DescMobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.4;">Antioksidan untuk membantu melindungi tubuh dari radikal bebas.</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-3.5 py-3.5">
-            <img src="assets/mobile/ing-sakura.png" alt="Ekstrak Sakura" class="h-14 w-14 shrink-0 rounded-full object-cover shadow-sm ring-2 ring-white" />
+          <div class="flex items-center" style="gap: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 14); padding-bottom: calc(var(--mu) * 14);">
+            <img src="assets/mobile/ing-sakura.png" alt="Ekstrak Sakura" class="shrink-0 rounded-full object-cover shadow-[0_2px_8px_rgba(91,57,147,0.14)] ring-2 ring-white" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);" />
             <div class="flex-1">
-              <h3 data-i18n="ing7Title" class="font-poppins text-[14.5px] font-semibold text-[#514090]">Ekstrak Sakura</h3>
-              <div class="my-1 h-[1.5px] w-full bg-[#d5deee]"></div>
-              <p data-i18n="ing7Desc" class="font-poppins text-[12px] font-medium leading-snug text-[#603d99]">Antioksidan alami yang membantu meratakan warna kulit.</p>
+              <h3 data-i18n="ing7TitleMobile" class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 14); line-height: 1.2;">Ekstrak Sakura</h3>
+              <div class="bg-[#cbb8e8]" style="margin: calc(var(--mu) * 5) 0; height: 1px;"></div>
+              <p data-i18n="ing7DescMobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.4;">Antioksidan alami yang membantu meratakan warna kulit.</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-3.5 py-3.5">
-            <img src="assets/mobile/ing-glutathione.png" alt="L-Glutathione" class="h-14 w-14 shrink-0 rounded-full object-cover shadow-sm ring-2 ring-white" />
+          <div class="flex items-center" style="gap: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 14); padding-bottom: calc(var(--mu) * 14);">
+            <img src="assets/mobile/ing-glutathione.png" alt="L-Glutathione" class="shrink-0 rounded-full object-cover shadow-[0_2px_8px_rgba(91,57,147,0.14)] ring-2 ring-white" style="width: calc(var(--mu) * 56); height: calc(var(--mu) * 56);" />
             <div class="flex-1">
-              <h3 data-i18n="ing8Title" class="font-poppins text-[14.5px] font-semibold text-[#514090]">L-Glutathione</h3>
-              <div class="my-1 h-[1.5px] w-full bg-[#d5deee]"></div>
-              <p data-i18n="ing8Desc" class="font-poppins text-[12px] font-medium leading-snug text-[#603d99]">Melindungi sel kulit dari kerusakan oksidatif yang disebabkan oleh radikal bebas.</p>
+              <h3 data-i18n="ing8TitleMobile" class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 14); line-height: 1.2;">L-Glutathione</h3>
+              <div class="bg-[#cbb8e8]" style="margin: calc(var(--mu) * 5) 0; height: 1px;"></div>
+              <p data-i18n="ing8DescMobile" class="font-poppins font-medium text-[#603d99]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.4;">Melindungi sel kulit dari kerusakan oksidatif yang disebabkan oleh radikal bebas.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- MOBILE SECTION 7: RESEARCH & FINDINGS -->
-      <section class="mobile-research-surface px-5 py-9 text-center">
-        <p data-i18n="researchEyebrow" class="font-poppins text-[11px] font-semibold tracking-[0.2em] text-[#7853b2]">
-          PENELITIAN DAN TEMUAN TENTANG
-        </p>
-        <h2 data-i18n="researchTitle" class="font-playfair mt-1 text-[32px] font-medium text-[#7853b2]">
-          Glucola RegenerAge II
-        </h2>
+      <!-- MOBILE SECTIONS 7 & 8: RESEARCH + TESTIMONIALS (Continuous Lavender Silk Backdrop) -->
+      <section class="relative overflow-hidden bg-[#ebe4f5] text-center" style="padding-top: calc(var(--mu) * 34); padding-bottom: calc(var(--mu) * 38);">
+        <!-- Continuous Lavender Silk Background -->
+        <img
+          src="assets/figma/6b75629fda92afc8.png"
+          alt=""
+          class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-85"
+        />
+        <!-- Top soft mist blend from Section 6 -->
+        <img
+          src="assets/figma/80caeeec9d7ff722.png"
+          alt=""
+          class="pointer-events-none absolute left-0 w-full object-cover opacity-85"
+          style="top: calc(var(--mu) * -28); height: calc(var(--mu) * 64);"
+        />
 
-        <div class="mt-6 flex flex-col gap-5">
-          <!-- National Research Card -->
-          <button
-            type="button"
-            data-research-img="assets/figma/0ae89226fadb2790.png"
-            data-research-title-key="research1ModalTitle"
-            class="research-trigger flex flex-col items-center rounded-3xl border border-white/80 bg-white/40 p-5 text-center shadow-sm backdrop-blur-sm"
+        <!-- PART A: RESEARCH & FINDINGS -->
+        <div class="relative z-10" style="padding-left: calc(var(--mu) * 20); padding-right: calc(var(--mu) * 20);">
+          <p
+            data-i18n="researchEyebrowMobile"
+            class="font-poppins font-semibold uppercase text-[#6e4aa8]"
+            style="font-size: calc(var(--mu) * 10.5); letter-spacing: 0.22em;"
           >
-            <div class="relative w-[210px]">
-              <img src="assets/figma/0ae89226fadb2790.png" alt="Jurnal Sains dan Kesehatan" class="w-full rounded shadow-md" />
-              <span class="zoom-badge absolute -bottom-2 -right-2 h-11 w-11">
-                <img src="assets/figma/95fb067364136d63.svg" alt="Zoom" class="h-full w-full" />
-              </span>
-            </div>
-            <p data-i18n-html="research1DescHtml" class="font-poppins mt-4 text-[13px] font-medium leading-relaxed text-[#7853b2]">
-              Kajian ilmiah nasional menjelaskan bahwa <strong class="font-bold">antioksidan menjadi salah satu pendekatan yang dipelajari untuk membantu menjaga kondisi kulit seiring bertambahnya usia.</strong>
-            </p>
-          </button>
-
-          <!-- International Research Card -->
-          <button
-            type="button"
-            data-research-img="assets/figma/a296fa2138bbe1d7.png"
-            data-research-title-key="research2ModalTitle"
-            class="research-trigger flex flex-col items-center rounded-3xl border border-white/80 bg-white/40 p-5 text-center shadow-sm backdrop-blur-sm"
+            PENELITIAN DAN TEMUAN TENTANG
+          </p>
+          <h2
+            data-i18n="researchTitle"
+            class="text-brand-gradient font-playfair font-medium"
+            style="margin-top: calc(var(--mu) * 8); font-size: calc(var(--mu) * 32.5); line-height: 1.12; letter-spacing: calc(var(--mu) * -0.8);"
           >
-            <div class="relative w-[210px]">
-              <img src="assets/figma/a296fa2138bbe1d7.png" alt="Wiley Vegan Collagen Study" class="w-full rounded shadow-md" />
-              <span class="zoom-badge absolute -bottom-2 -right-2 h-11 w-11">
-                <img src="assets/figma/bd9cd6193c6a5757.svg" alt="Zoom" class="h-full w-full" />
-              </span>
-            </div>
-            <p data-i18n-html="research2DescHtml" class="font-poppins mt-4 text-[13px] font-medium leading-relaxed text-[#7853b2]">
-              Artikel internasional membahas <strong class="font-bold">potensi Vegan Collagen dalam mendukung aspek kecantikan</strong>
-            </p>
-          </button>
-        </div>
-      </section>
+            Glucola RegenerAge II
+          </h2>
 
-      <!-- MOBILE SECTION 8: TESTIMONIALS -->
-      <section class="relative bg-gradient-to-b from-[#ecdaf7] via-[#f0e2f9] to-[#f8f3fd] px-5 py-9 text-center">
-        <h2 class="font-playfair text-[29px] font-medium leading-tight text-[#7853b2]">
-          <span class="block" data-i18n="testiTitleLine1">Perjalanan Kecantikan Mereka</span>
-          <span class="block">
-            <span data-i18n="testiTitleLine2Prefix">Bersama </span>
-            <span data-i18n="testiTitleHighlight" class="text-[#e661e2]">Glucola RegenerAge II</span>
-          </span>
-        </h2>
-        <img src="assets/figma/20e998d071d94f50.svg" alt="" class="mx-auto mt-1.5 w-48" />
-
-        <div class="mt-6 flex flex-col gap-6">
-          <!-- Evelyn -->
-          <div>
+          <div class="flex flex-col" style="margin-top: calc(var(--mu) * 22); gap: calc(var(--mu) * 18);">
+            <!-- National Research Card -->
             <button
               type="button"
-              data-video-src="assets/videos/evelyn.webm"
-              data-video-poster="assets/figma/7ebb1af31e8011ba.png"
-              data-video-label-key="videoEvelynTitle"
-              data-video-label="Review Produk Glucola RegenerAge — DJ Evelyn Nada Anjani"
-              class="video-trigger relative block w-full overflow-hidden rounded-2xl shadow-md"
+              data-research-img="assets/figma/0ae89226fadb2790.png"
+              data-research-title-key="research1ModalTitle"
+              class="research-trigger flex flex-col items-center border border-white/80 bg-white/35 text-center shadow-[0_6px_20px_rgba(120,83,178,0.1)] backdrop-blur-sm transition hover:bg-white/50 focus:outline-none"
+              style="border-radius: calc(var(--mu) * 18); padding: calc(var(--mu) * 22) calc(var(--mu) * 18) calc(var(--mu) * 20);"
             >
-              <img src="assets/figma/7ebb1af31e8011ba.png" alt="DJ Evelyn Nada Anjani" class="aspect-[4/4.2] w-full object-cover" />
-              <span class="play-badge absolute bottom-3 left-3 flex h-14 w-14 items-center justify-center">
-                <img src="assets/figma/b390a614aabe0b21.svg" alt="" class="icon-flip-y absolute inset-0 h-full w-full" />
-                <img src="assets/figma/228f5b0308c62ec6.svg" alt="Play" class="icon-flip-y relative ml-1 h-6 w-5" />
-              </span>
-            </button>
-            <div class="mt-2.5 rounded-2xl bg-[#bfb0dd] px-4 py-3.5 text-center">
-              <p data-i18n-html="testi1CaptionMobileHtml" class="font-poppins text-[13px] font-medium leading-snug text-[#603d99]">
-                Review produk Glucola RegenerAge oleh<br><strong class="font-bold">DJ Evelyn Nada Anjani</strong>
+              <div class="relative" style="width: calc(var(--mu) * 206);">
+                <img src="assets/figma/0ae89226fadb2790.png" alt="Jurnal Sains dan Kesehatan" class="w-full shadow-[0_8px_20px_rgba(91,57,147,0.18)]" />
+                <span class="zoom-badge absolute" style="right: calc(var(--mu) * -10); bottom: calc(var(--mu) * -10); width: calc(var(--mu) * 44); height: calc(var(--mu) * 44);">
+                  <img src="assets/figma/95fb067364136d63.svg" alt="Zoom paper" class="h-full w-full drop-shadow-md" />
+                </span>
+              </div>
+              <p
+                data-i18n-html="research1DescMobileHtml"
+                class="font-poppins font-medium text-[#5f3e97]"
+                style="margin-top: calc(var(--mu) * 18); font-size: calc(var(--mu) * 13); line-height: 1.46;"
+              >
+                Kajian ilmiah nasional menjelaskan bahwa <strong class="font-bold">antioksidan</strong> menjadi salah satu pendekatan yang dipelajari untuk membantu menjaga kondisi kulit seiring bertambahnya usia.
               </p>
-            </div>
-          </div>
+            </button>
 
-          <!-- Ellyanti -->
-          <div>
-            <div class="relative overflow-hidden rounded-2xl shadow-md">
-              <img src="assets/figma/d94c2dec70f2cbe5.png" alt="Testimoni Ellyanti" class="aspect-[4/3.8] w-full object-cover" />
-              <div data-lang-only="en" class="hidden absolute bottom-3 left-1/2 -translate-x-1/2 rounded-lg bg-[#603d99] px-5 py-2 text-center text-xs font-semibold tracking-wider text-white shadow">
-                MCI SERIES<br>TESTIMONIAL
+            <!-- International Research Card -->
+            <button
+              type="button"
+              data-research-img="assets/figma/a296fa2138bbe1d7.png"
+              data-research-title-key="research2ModalTitle"
+              class="research-trigger flex flex-col items-center border border-white/80 bg-white/35 text-center shadow-[0_6px_20px_rgba(120,83,178,0.1)] backdrop-blur-sm transition hover:bg-white/50 focus:outline-none"
+              style="border-radius: calc(var(--mu) * 18); padding: calc(var(--mu) * 22) calc(var(--mu) * 18) calc(var(--mu) * 20);"
+            >
+              <div class="relative" style="width: calc(var(--mu) * 206);">
+                <img src="assets/figma/a296fa2138bbe1d7.png" alt="Wiley Vegan Collagen Study" class="w-full shadow-[0_8px_20px_rgba(91,57,147,0.18)]" />
+                <span class="zoom-badge absolute" style="right: calc(var(--mu) * -10); bottom: calc(var(--mu) * -10); width: calc(var(--mu) * 44); height: calc(var(--mu) * 44);">
+                  <img src="assets/figma/bd9cd6193c6a5757.svg" alt="Zoom paper" class="h-full w-full drop-shadow-md" />
+                </span>
+              </div>
+              <p
+                data-i18n-html="research2DescMobileHtml"
+                class="font-poppins font-medium text-[#5f3e97]"
+                style="margin-top: calc(var(--mu) * 18); font-size: calc(var(--mu) * 13); line-height: 1.46;"
+              >
+                Artikel internasional membahas potensi <strong class="font-bold">Vegan Collagen</strong> dalam mendukung aspek kecantikan.
+              </p>
+            </button>
+          </div>
+        </div>
+
+        <!-- PART B: TESTIMONIALS -->
+        <div class="relative z-10" style="margin-top: calc(var(--mu) * 42); padding-left: calc(var(--mu) * 22); padding-right: calc(var(--mu) * 22);">
+          <h2
+            data-i18n-html="testiTitleMobileHtml"
+            class="text-brand-gradient font-playfair font-medium"
+            style="font-size: calc(var(--mu) * 29.5); line-height: 1.15; letter-spacing: calc(var(--mu) * -0.7);"
+          >
+            Perjalanan Kecantikan<br>Mereka Bersama<br>Glucola RegenerAge II
+          </h2>
+          <!-- Pink Brushstroke Underline -->
+          <img
+            src="assets/figma/20e998d071d94f50.svg"
+            alt=""
+            class="pointer-events-none mx-auto"
+            style="margin-top: calc(var(--mu) * 8); width: calc(var(--mu) * 182); height: calc(var(--mu) * 11);"
+          />
+
+          <div class="flex flex-col" style="margin-top: calc(var(--mu) * 24); gap: calc(var(--mu) * 24);">
+            <!-- Card 1: DJ Evelyn (Local WebM Modal) -->
+            <div>
+              <div class="relative">
+                <button
+                  type="button"
+                  data-video-src="assets/videos/evelyn.webm"
+                  data-video-poster="assets/figma/7ebb1af31e8011ba.png"
+                  data-video-label-key="videoEvelynTitle"
+                  data-video-label="Review Produk Glucola RegenerAge — DJ Evelyn Nada Anjani"
+                  class="video-trigger group relative block w-full text-left focus:outline-none"
+                >
+                  <div class="overflow-hidden shadow-md" style="border-radius: calc(var(--mu) * 4);">
+                    <img src="assets/figma/7ebb1af31e8011ba.png" alt="DJ Evelyn Nada Anjani" class="aspect-[1/1.02] w-full object-cover transition duration-300 group-hover:scale-105" />
+                  </div>
+                  <span
+                    class="play-badge absolute flex items-center justify-center drop-shadow-md"
+                    style="left: calc(var(--mu) * -10); bottom: calc(var(--mu) * 8); width: calc(var(--mu) * 50); height: calc(var(--mu) * 50);"
+                  >
+                    <img src="assets/figma/b390a614aabe0b21.svg" alt="" class="icon-flip-y absolute inset-0 h-full w-full" />
+                    <img src="assets/figma/228f5b0308c62ec6.svg" alt="Play video" class="icon-flip-y relative" style="margin-left: calc(var(--mu) * 3); width: calc(var(--mu) * 17); height: calc(var(--mu) * 20);" />
+                  </span>
+                </button>
+              </div>
+              <div class="bg-[#c7b7e4]/90 text-center shadow-sm" style="margin-top: calc(var(--mu) * 10); border-radius: calc(var(--mu) * 10); padding: calc(var(--mu) * 14) calc(var(--mu) * 16);">
+                <p data-i18n-html="testi1CaptionMobileHtml" class="font-poppins font-medium text-[#5c3b96]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.55;">
+                  Review produk Glucola RegenerAge oleh<br><strong class="font-bold">DJ Evelyn Nada Anjani</strong>
+                </p>
               </div>
             </div>
-            <div class="mt-2.5 rounded-2xl bg-[#bfb0dd] px-4 py-4 text-center">
-              <p data-i18n="testi2Quote" class="font-poppins text-[12.5px] font-medium leading-relaxed text-[#603d99]">
-                “Perawatan dari luar dan dalam membantu membuat flek tampak memudar, kulit lebih lembap, dan terlihat lebih cerah.” — Ellyanti
-              </p>
-              <p data-i18n-html="testi2ProductsHtml" class="font-poppins mt-2 text-[12px] font-extrabold leading-snug text-[#603d99]">
-                Rangkaian Produk: Nano Spray, Lumiface,<br>HDL SOP &amp; Glucola RegenerAge II
-              </p>
+
+            <!-- Card 2: Ellyanti Before/After -->
+            <div>
+              <div class="relative overflow-hidden shadow-md" style="border-radius: calc(var(--mu) * 4);">
+                <img src="assets/figma/d94c2dec70f2cbe5.png" alt="Testimoni Ellyanti" class="aspect-[1/1.02] w-full object-cover" />
+                <!-- Exact Figma Mobile EN soft lavender pill badge ("MCI Testimonial Series") covering ID overlay -->
+                <div
+                  data-lang-only="en"
+                  class="hidden absolute left-1/2 -translate-x-1/2 flex items-center justify-center bg-[#efe6fa] text-center shadow-[0_4px_14px_rgba(91,57,147,0.16)]"
+                  style="bottom: calc(var(--mu) * 6); width: calc(var(--mu) * 268); height: calc(var(--mu) * 86); border-radius: calc(var(--mu) * 12); padding: 0 calc(var(--mu) * 16);"
+                >
+                  <span class="font-poppins font-bold text-[#5b3993]" style="font-size: calc(var(--mu) * 16); line-height: 1.2;">MCI Testimonial Series</span>
+                </div>
+              </div>
+              <div class="bg-[#c7b7e4]/90 text-center shadow-sm" style="margin-top: calc(var(--mu) * 10); border-radius: calc(var(--mu) * 10); padding: calc(var(--mu) * 16) calc(var(--mu) * 16);">
+                <p data-i18n="testi2QuoteMobile" class="font-poppins font-medium text-[#5c3b96]" style="font-size: calc(var(--mu) * 12); line-height: 1.48;">
+                  “Perawatan dari luar dan dalam membantu membuat flek tampak memudar, kulit lebih lembap, dan terlihat lebih cerah.”
+                </p>
+                <p class="font-poppins font-bold text-[#5c3b96]" style="margin-top: calc(var(--mu) * 8); font-size: calc(var(--mu) * 12.6);">Ellyanti</p>
+                <p data-i18n="testi2ProductsMobile" class="font-poppins font-medium text-[#5c3b96]" style="margin-top: calc(var(--mu) * 8); font-size: calc(var(--mu) * 11.4); line-height: 1.45;">
+                  Rangkaian produk Nano Spray, Lumiface, HDL SOP &amp; Glucola RegenerAge II
+                </p>
+              </div>
+            </div>
+
+            <!-- Card 3: Ibu Mia (Local WebM Modal) -->
+            <div>
+              <div class="relative">
+                <button
+                  type="button"
+                  data-video-src="assets/videos/mia.webm"
+                  data-video-poster="assets/figma/005921de69906c7d.png"
+                  data-video-label-key="videoMiaTitle"
+                  data-video-label="Testimoni Produk Glucola RegenerAge — Ibu Mia"
+                  class="video-trigger group relative block w-full text-left focus:outline-none"
+                >
+                  <div class="overflow-hidden shadow-md" style="border-radius: calc(var(--mu) * 4);">
+                    <img src="assets/figma/005921de69906c7d.png" alt="Testimoni Ibu Mia" class="aspect-[1/1.02] w-full object-cover transition duration-300 group-hover:scale-105" />
+                  </div>
+                  <span
+                    class="play-badge absolute flex items-center justify-center drop-shadow-md"
+                    style="left: calc(var(--mu) * -10); bottom: calc(var(--mu) * 8); width: calc(var(--mu) * 50); height: calc(var(--mu) * 50);"
+                  >
+                    <img src="assets/figma/b390a614aabe0b21.svg" alt="" class="icon-flip-y absolute inset-0 h-full w-full" />
+                    <img src="assets/figma/228f5b0308c62ec6.svg" alt="Play video" class="icon-flip-y relative" style="margin-left: calc(var(--mu) * 3); width: calc(var(--mu) * 17); height: calc(var(--mu) * 20);" />
+                  </span>
+                </button>
+              </div>
+              <div class="bg-[#c7b7e4]/90 text-center shadow-sm" style="margin-top: calc(var(--mu) * 10); border-radius: calc(var(--mu) * 10); padding: calc(var(--mu) * 14) calc(var(--mu) * 16);">
+                <p data-i18n-html="testi3CaptionMobileHtml" class="font-poppins font-medium text-[#5c3b96]" style="font-size: calc(var(--mu) * 12.2); line-height: 1.55;">
+                  Testimoni produk Glucola RegenerAge oleh<br><strong class="font-bold">Ibu Mia</strong>
+                </p>
+              </div>
             </div>
           </div>
 
-          <!-- Ibu Mia -->
-          <div>
-            <button
-              type="button"
-              data-video-src="assets/videos/mia.webm"
-              data-video-poster="assets/figma/005921de69906c7d.png"
-              data-video-label-key="videoMiaTitle"
-              data-video-label="Testimoni Produk Glucola RegenerAge — Ibu Mia"
-              class="video-trigger relative block w-full overflow-hidden rounded-2xl shadow-md"
-            >
-              <img src="assets/figma/005921de69906c7d.png" alt="Testimoni Ibu Mia" class="aspect-[4/4] w-full object-cover" />
-              <span class="play-badge absolute bottom-3 left-3 flex h-14 w-14 items-center justify-center">
-                <img src="assets/figma/b390a614aabe0b21.svg" alt="" class="icon-flip-y absolute inset-0 h-full w-full" />
-                <img src="assets/figma/228f5b0308c62ec6.svg" alt="Play" class="icon-flip-y relative ml-1 h-6 w-5" />
-              </span>
-            </button>
-            <div class="mt-2.5 rounded-2xl bg-[#bfb0dd] px-4 py-3.5 text-center">
-              <p data-i18n-html="testi3CaptionMobileHtml" class="font-poppins text-[13px] font-medium leading-snug text-[#603d99]">
-                Testimoni produk Glucola RegenerAge oleh<br><strong class="font-bold">Ibu Mia</strong>
-              </p>
-            </div>
-          </div>
+          <h3
+            data-i18n="testiClosing"
+            class="text-brand-gradient font-playfair font-bold"
+            style="margin-top: calc(var(--mu) * 32); font-size: calc(var(--mu) * 26); line-height: 1.15; letter-spacing: calc(var(--mu) * -0.5);"
+          >
+            Selanjutnya Giliran Anda!
+          </h3>
         </div>
 
-        <h3 data-i18n="testiClosing" class="text-brand-gradient font-playfair mt-8 text-[30px] font-semibold">
-          Selanjutnya Giliran Anda!
-        </h3>
+        <!-- Bottom soft mist seam -->
+        <img
+          src="assets/figma/80caeeec9d7ff722.png"
+          alt=""
+          class="pointer-events-none absolute left-0 w-full object-cover opacity-90"
+          style="bottom: calc(var(--mu) * -28); height: calc(var(--mu) * 64);"
+        />
       </section>
 
       <!-- MOBILE SECTION 9: FINAL CTA -->
-      <section class="relative overflow-hidden bg-gradient-to-b from-[#f8f3fd] via-[#f2e8fa] to-[#ebe0f6] px-5 pt-7 pb-4 text-center">
-        <p data-i18n="ctaEyebrow" class="font-poppins text-[14px] font-semibold text-[#7853b2]">
-          Usiamu Akan Terus Bertambah
-        </p>
-        <h2 data-i18n-html="ctaTitleHtml" class="text-brand-gradient font-playfair mt-1 text-[38px] font-semibold leading-[1.08]">
-          Kilaumu tak<br>harus memudar!
-        </h2>
-        <p data-i18n-html="ctaBodyHtml" class="font-poppins mx-auto mt-3 max-w-[330px] text-[13.5px] font-medium leading-relaxed text-[#603d99]">
-          Lengkapi perawatan kecantikan dari dalam tubuh. Pilih <strong class="font-extrabold">Glucola RegenerAge II</strong> yang lebih selaras dengan gaya hidupmu!
-        </p>
-
-        <button
-          type="button"
-          data-open-shop
-          aria-label="Shop Now"
-          class="shop-now-btn relative mx-auto mt-4 block h-[72px] w-[235px] overflow-hidden"
-        >
-          <img
-            src="assets/figma/0b3ffcb63e3cf64e.png"
-            alt="Shop Now"
-            class="absolute max-w-none"
-            style="height: 183.61%; width: 100.06%; left: -0.03%; top: -40.98%;"
-          />
-        </button>
-
-        <img src="assets/mobile/cta-product.png" alt="Glucola RegenerAge II" class="mx-auto mt-3 w-full rounded-2xl object-contain" />
-      </section>
-
-      <!-- MOBILE SECTION 10: FAQ -->
-      <section class="relative overflow-hidden bg-[#ebe4f5] px-5 pt-8 pb-12 text-center">
-        <img src="assets/figma/1211dd332e84fb16.png" alt="" class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-80" style="transform: scaleY(-1);" />
-
-        <div class="relative z-10">
-          <h2 data-i18n="faqTitle" class="text-brand-gradient font-playfair text-[44px] font-semibold leading-none">FAQ</h2>
-          <p data-i18n="faqSubtitle" class="font-poppins mt-1.5 text-[11px] font-semibold tracking-[0.22em] text-[#7853b2]">
-            FREQUENTLY ASKED QUESTION
+      <section class="relative overflow-hidden bg-gradient-to-b from-[#faf6fe] via-[#f5ecfc] to-[#efe3f9] text-center" style="padding-top: calc(var(--mu) * 26); padding-bottom: calc(var(--mu) * 6);">
+        <div style="padding-left: calc(var(--mu) * 24); padding-right: calc(var(--mu) * 24);">
+          <p
+            data-i18n="ctaEyebrowMobile"
+            class="font-poppins font-medium text-[#7853b2]"
+            style="font-size: calc(var(--mu) * 14); line-height: 1.2;"
+          >
+            Usiamu akan terus bertambah
+          </p>
+          <h2
+            data-i18n-html="ctaTitleMobileHtml"
+            class="text-brand-gradient font-playfair font-medium"
+            style="margin-top: calc(var(--mu) * 8); font-size: calc(var(--mu) * 35); line-height: 1.1; letter-spacing: calc(var(--mu) * -0.8);"
+          >
+            Kilaumu tak<br>harus memudar!
+          </h2>
+          <p
+            data-i18n-html="ctaBodyMobileHtml"
+            class="font-poppins mx-auto font-medium text-[#603d99]"
+            style="margin-top: calc(var(--mu) * 14); max-width: calc(var(--mu) * 336); font-size: calc(var(--mu) * 13); line-height: 1.48;"
+          >
+            Lengkapi perawatan kecantikan dari dalam tubuh. Pilih <strong class="font-bold">Glucola RegenerAge II</strong> yang lebih selaras dengan gaya hidupmu!
           </p>
 
-          <div class="mt-6 flex flex-col gap-9">
+          <button
+            type="button"
+            data-open-shop
+            aria-label="Shop Now"
+            class="shop-now-btn relative mx-auto block overflow-hidden focus:outline-none"
+            style="margin-top: calc(var(--mu) * 18); width: calc(var(--mu) * 212); height: calc(var(--mu) * 66);"
+          >
+            <img
+              src="assets/figma/0b3ffcb63e3cf64e.png"
+              alt="Shop Now"
+              class="absolute max-w-none"
+              style="height: 183.61%; width: 100.06%; left: -0.03%; top: -40.98%;"
+            />
+          </button>
+        </div>
+
+        <!-- Full-Bleed Product Splash Artwork -->
+        <div class="relative w-full" style="margin-top: calc(var(--mu) * 10);">
+          <img
+            src="assets/mobile/cta-product.png"
+            alt="Glucola RegenerAge II Product Splash"
+            class="soft-fade-y pointer-events-none block w-full object-cover"
+          />
+        </div>
+      </section>
+
+      <!-- MOBILE SECTION 10: INTERACTIVE FAQ -->
+      <section class="relative overflow-hidden bg-[#ebe4f5] text-center" style="padding-top: calc(var(--mu) * 34); padding-bottom: calc(var(--mu) * 52);">
+        <img
+          src="assets/figma/1211dd332e84fb16.png"
+          alt=""
+          class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-85"
+          style="transform: scaleY(-1);"
+        />
+        <!-- Soft top blend into Section 9 -->
+        <img
+          src="assets/figma/80caeeec9d7ff722.png"
+          alt=""
+          class="pointer-events-none absolute left-0 w-full object-cover opacity-80"
+          style="top: calc(var(--mu) * -36); height: calc(var(--mu) * 58);"
+        />
+
+        <div class="relative z-10" style="padding-left: calc(var(--mu) * 22); padding-right: calc(var(--mu) * 22);">
+          <h2
+            data-i18n="faqTitle"
+            class="text-brand-gradient font-playfair font-medium"
+            style="font-size: calc(var(--mu) * 38); line-height: 1; letter-spacing: calc(var(--mu) * -0.8);"
+          >
+            FAQ
+          </h2>
+          <p
+            data-i18n="faqSubtitleMobile"
+            class="font-poppins font-semibold uppercase text-[#6e4aa8]"
+            style="margin-top: calc(var(--mu) * 6); font-size: calc(var(--mu) * 10.5); letter-spacing: 0.24em;"
+          >
+            FREQUENTLY ASKED QUESTIONS
+          </p>
+
+          <div class="flex flex-col" style="margin-top: calc(var(--mu) * 26); gap: calc(var(--mu) * 34);">
             <!-- Mobile FAQ 1 -->
             <div
               role="button"
               tabindex="0"
               aria-expanded="false"
               data-faq-toggle
-              class="faq-item faq-card-shadow relative cursor-pointer rounded-3xl border-2 border-white bg-white px-5 pt-6 pb-10 text-center"
+              class="faq-item faq-card-shadow relative cursor-pointer border-2 border-white bg-white text-center transition focus:outline-none focus:ring-4 focus:ring-[#a881e7]/35"
+              style="border-radius: calc(var(--mu) * 18); padding: calc(var(--mu) * 28) calc(var(--mu) * 22) calc(var(--mu) * 38);"
             >
-              <h3 data-i18n="faq1Q" class="font-poppins text-[15px] font-semibold leading-snug text-[#7853b2]">
+              <h3 data-i18n="faq1QMobile" class="font-poppins font-semibold text-[#5f3e97]" style="font-size: calc(var(--mu) * 13.8); line-height: 1.4;">
                 Bagaimana anjuran menyajikan Glucola RegenerAge II?
               </h3>
               <div class="faq-answer-wrapper">
                 <div class="faq-answer-inner">
-                  <p data-i18n="faq1A" class="font-poppins mt-3 border-t border-[#ebe4f5] pt-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">
+                  <p data-i18n="faq1A" class="font-poppins border-t border-[#ebe4f5] font-medium text-[#603d99]" style="margin-top: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 12); font-size: calc(var(--mu) * 12.2); line-height: 1.55;">
                     Larutkan 1 sachet Glucola RegenerAge II ke dalam 150 ml air, lalu aduk hingga tercampur rata. Hindari penggunaan air panas untuk menjaga kualitas kandungan collagen di dalamnya.
                   </p>
                 </div>
               </div>
-              <span class="faq-chevron-btn absolute -bottom-5 left-1/2 h-11 w-11 -translate-x-1/2">
-                <img src="assets/figma/b089fa6e3fc3c9cf.svg" alt="Toggle" class="h-full w-full" />
+              <span
+                class="faq-chevron-btn absolute left-1/2 -translate-x-1/2"
+                style="bottom: calc(var(--mu) * -21); width: calc(var(--mu) * 42); height: calc(var(--mu) * 42);"
+              >
+                <img src="assets/figma/b089fa6e3fc3c9cf.svg" alt="Toggle answer" class="h-full w-full" />
               </span>
             </div>
 
@@ -1800,20 +2102,24 @@
               tabindex="0"
               aria-expanded="false"
               data-faq-toggle
-              class="faq-item faq-card-shadow relative cursor-pointer rounded-3xl border-2 border-white bg-white px-5 pt-6 pb-10 text-center"
+              class="faq-item faq-card-shadow relative cursor-pointer border-2 border-white bg-white text-center transition focus:outline-none focus:ring-4 focus:ring-[#a881e7]/35"
+              style="border-radius: calc(var(--mu) * 18); padding: calc(var(--mu) * 28) calc(var(--mu) * 22) calc(var(--mu) * 38);"
             >
-              <h3 data-i18n="faq2Q" class="font-poppins text-[15px] font-semibold leading-snug text-[#7853b2]">
+              <h3 data-i18n="faq2QMobile" class="font-poppins font-semibold text-[#5f3e97]" style="font-size: calc(var(--mu) * 13.8); line-height: 1.4;">
                 Bagaimana cara menyimpan Glucola RegenerAge II agar kualitas produk tetap terjaga?
               </h3>
               <div class="faq-answer-wrapper">
                 <div class="faq-answer-inner">
-                  <p data-i18n="faq2A" class="font-poppins mt-3 border-t border-[#ebe4f5] pt-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">
+                  <p data-i18n="faq2A" class="font-poppins border-t border-[#ebe4f5] font-medium text-[#603d99]" style="margin-top: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 12); font-size: calc(var(--mu) * 12.2); line-height: 1.55;">
                     Simpan di tempat sejuk dan kering, jauh dari sinar matahari. Habiskan 1 sachet dalam sekali konsumsi setelah dibuka.
                   </p>
                 </div>
               </div>
-              <span class="faq-chevron-btn absolute -bottom-5 left-1/2 h-11 w-11 -translate-x-1/2">
-                <img src="assets/figma/4af1c0297eb2dff9.svg" alt="Toggle" class="h-full w-full" />
+              <span
+                class="faq-chevron-btn absolute left-1/2 -translate-x-1/2"
+                style="bottom: calc(var(--mu) * -21); width: calc(var(--mu) * 42); height: calc(var(--mu) * 42);"
+              >
+                <img src="assets/figma/4af1c0297eb2dff9.svg" alt="Toggle answer" class="h-full w-full" />
               </span>
             </div>
 
@@ -1823,20 +2129,24 @@
               tabindex="0"
               aria-expanded="false"
               data-faq-toggle
-              class="faq-item faq-card-shadow relative cursor-pointer rounded-3xl border-2 border-white bg-white px-5 pt-6 pb-10 text-center"
+              class="faq-item faq-card-shadow relative cursor-pointer border-2 border-white bg-white text-center transition focus:outline-none focus:ring-4 focus:ring-[#a881e7]/35"
+              style="border-radius: calc(var(--mu) * 18); padding: calc(var(--mu) * 28) calc(var(--mu) * 22) calc(var(--mu) * 38);"
             >
-              <h3 data-i18n="faq3Q" class="font-poppins text-[15px] font-semibold leading-snug text-[#7853b2]">
+              <h3 data-i18n="faq3QMobile" class="font-poppins font-semibold text-[#5f3e97]" style="font-size: calc(var(--mu) * 13.8); line-height: 1.4;">
                 Siapa saja yang cocok mengonsumsi Glucola RegenerAge II?
               </h3>
               <div class="faq-answer-wrapper">
                 <div class="faq-answer-inner">
-                  <p data-i18n="faq3A" class="font-poppins mt-3 border-t border-[#ebe4f5] pt-3 text-[12.5px] font-medium leading-relaxed text-[#603d99]">
+                  <p data-i18n="faq3A" class="font-poppins border-t border-[#ebe4f5] font-medium text-[#603d99]" style="margin-top: calc(var(--mu) * 14); padding-top: calc(var(--mu) * 12); font-size: calc(var(--mu) * 12.2); line-height: 1.55;">
                     Cocok untuk kamu yang ingin merawat kecantikan dari dalam dan mendapatkan dukungan antioksidan, termasuk vegetarian, vegan, atau yang menghindari bahan berbasis ikan.
                   </p>
                 </div>
               </div>
-              <span class="faq-chevron-btn absolute -bottom-5 left-1/2 h-11 w-11 -translate-x-1/2">
-                <img src="assets/figma/b6a63b106aa3cc72.svg" alt="Toggle" class="h-full w-full" />
+              <span
+                class="faq-chevron-btn absolute left-1/2 -translate-x-1/2"
+                style="bottom: calc(var(--mu) * -21); width: calc(var(--mu) * 42); height: calc(var(--mu) * 42);"
+              >
+                <img src="assets/figma/b6a63b106aa3cc72.svg" alt="Toggle answer" class="h-full w-full" />
               </span>
             </div>
           </div>
@@ -1844,8 +2154,8 @@
       </section>
 
       <!-- MOBILE FOOTER -->
-      <footer class="bg-white px-4 py-4 text-center shadow-[0_-1px_4px_rgba(0,0,0,0.08)]">
-        <p data-i18n="footerCopyright" class="font-opensans text-[11px] font-medium text-[#7853b2]">
+      <footer class="bg-white text-center shadow-[0_-1px_4px_rgba(0,0,0,0.06)]" style="padding: calc(var(--mu) * 12) calc(var(--mu) * 14);">
+        <p data-i18n="footerCopyright" class="font-opensans font-medium text-[#7853b2]" style="font-size: calc(var(--mu) * 10.2);">
           © Copyright PT Millionaire Club Indonesia. All Rights Reserved
         </p>
       </footer>

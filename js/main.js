@@ -12,6 +12,8 @@ const TRANSLATIONS = {
     heroEyebrow: 'Usia bertambah? No Worries!',
     heroTitleLine1: 'Rawat Kulit ',
     heroTitleLine2: 'Ala Artis Korea!',
+    heroTitleMobileLine1: 'Rawat Kulit',
+    heroTitleMobileLine2: 'Ala Artis Korea!',
     heroSubHtml:
       'Lengkapi <strong class="font-bold">perawatan kulit dari luar dan nutrisi kecantikan dari dalam</strong><br class="hidden lg:inline"> bersama Glucola RegenerAge II',
     heroSubMobileHtml:
@@ -22,18 +24,28 @@ const TRANSLATIONS = {
     badgeBpomSub: 'MD 867031013367',
     badgeVeganTitle: 'Vegan Friendly',
     badgeVeganSub: 'Bebas dari zat hewani',
+    badgeVeganSubMobile: 'Bebas dari zat hewani',
 
     // Section 2: Problem
     problemEyebrow: 'Seiring Bertambahnya Usia<span class="italic">..</span>',
+    problemEyebrowMobile: 'Seiring bertambahnya usia...',
     problemTitleLine1: 'Apa yang Mulai ',
     problemTitleLine2: 'Anda Rasakan dari Kulit?',
+    problemTitleMobileLine1: 'Apa yang Mulai Anda',
+    problemTitleMobileLine2: 'Rasakan dari Kulit?',
     symptom1: 'Kulit mulai terlihat kusam',
     symptom2: 'Terasa lebih kering',
     symptom3: 'Kekenyalan mulai berkurang',
     symptom4: 'Garis halus mulai terlihat',
     symptom5: 'Kulit mudah terlihat lelah',
+    symptom1Mobile: 'Kulit mulai terlihat kusam',
+    symptom2Mobile: 'Terasa lebih kering',
+    symptom3Mobile: 'Kekenyalan mulai berkurang',
+    symptom4Mobile: 'Garis halus mulai terlihat',
+    symptom5Mobile: 'Kulit mudah terlihat lelah',
     problemPromptHtml:
       'Ingin <strong class="font-bold">menjaga kulit sebelum tanda usia semakin terlihat</strong>?',
+    problemPromptMobileHtml: 'Ingin menjaga kulit sebelum tanda usia semakin terlihat?',
     problemCta: 'Temukan Beauty Routine Saya',
 
     // Section 3: Age Progression
@@ -57,56 +69,98 @@ const TRANSLATIONS = {
     veganTitleMobileLine2: '<span class="italic font-normal">Meets </span>Vegan Lifestyle',
     veganPara1:
       'Pilihan hidup vegetarian atau vegan dan alergi terhadap ikan bukan penghalang untuk tetap merawat kecantikan dari dalam.',
+    veganPara1Mobile:
+      'Pilihan hidup vegetarian atau vegan dan alergi terhadap ikan bukan penghalang untuk tetap merawat kecantikan dari dalam.',
     veganPara2Html:
       'Glucola RegenerAge II hadir dengan <strong class="font-extrabold">komposisi bahan vegan friendly</strong> dengan menggunakan kombinasi <strong class="font-extrabold">Collagen berbasis tumbuhan.</strong>',
+    veganPara2MobileHtml:
+      'Glucola RegenerAge II hadir dengan komposisi bahan <strong class="font-bold">vegan friendly</strong> menggunakan kombinasi <strong class="font-bold">kolagen berbasis tumbuhan.</strong>',
     veganCheck1: 'Bantu kurangi tanda penuaan',
     veganCheck2: 'Bantu cerahkan kulit kusam',
     veganCheck3: 'Perlindungan antioksidan tubuh',
+    veganCheck1Mobile: 'Bantu kurangi tanda penuaan',
+    veganCheck2Mobile: 'Bantu cerahkan kulit kusam',
+    veganCheck3Mobile: 'Perlindungan antioksidan tubuh',
 
     // Section 5: Why Choose
     whyEyebrow: 'Mengapa Memilih',
+    whyEyebrowMobile: 'Mengapa memilih',
     why1Title: 'Vegetable Collagen',
     why1Desc: 'Mengandung zat Collagen yang berasal dari tumbuhan, vegan-friendly & hypoallergenic',
+    why1TitleMobile: 'Vegetable Collagen',
+    why1DescMobile: 'Mengandung kolagen yang berasal dari tumbuhan, vegan-friendly dan hypoallergenic.',
     why2Title: '‘Skincare’ yang Diminum',
     why2Desc: 'Supplemen pendukung skincare dengan menutrisi kulit dari dalam tubuh yang aman dikonsumsi setiap hari.',
+    why2TitleMobile: '“Skincare” yang Diminum',
+    why2DescMobile: 'Suplemen pendukung skincare dengan menutrisi kulit dari dalam tubuh yang aman dikonsumsi setiap hari.',
     why3Title: 'Antioxidant Support',
     why3Desc: 'Mengandung kombinasi bahan antioxidant untuk bantu lindungi sel dari radikal bebas.',
+    why3TitleMobile: 'Antioxidant Support',
+    why3DescMobile: 'Mengandung kombinasi bahan antioksidan untuk membantu melindungi sel dari radikal bebas.',
     why4Title: 'Rasa yang menyegarkan',
     why4Desc: 'Dengan rasa Blackcurrant yang segar, rutinitas minum Glucola RegenerAge II jadi menyenangkan.',
+    why4TitleMobile: 'Rasa yang Menyegarkan',
+    why4DescMobile: 'Dengan rasa blackcurrant yang segar, rutinitas minum Glucola RegenerAge II jadi menyenangkan.',
     why5Title: 'Gula alami nol kalori',
     why5Desc: 'Menggunakan zat pemanis dari Stevia, sehingga kalori tetap rendah',
+    why5TitleMobile: 'Gula Alami Nol Kalori',
+    why5DescMobile: 'Menggunakan pemanis dari stevia sehingga kalori tetap rendah.',
     why6Title: 'Sertifikasi Halal & BPOM',
     why6Desc: 'Glucola RegenerAge II telah bersertifikasi Halal MUI dan lolos uji BPOM RI.',
+    why6TitleMobile: 'Sertifikasi Halal & BPOM',
+    why6DescMobile: 'Glucola RegenerAge II telah bersertifikasi Halal MUI dan lolos uji BPOM RI.',
 
     // Section 6: 8 Active Ingredients
     ingEyebrow: 'Dengan Kebaikan dari',
+    ingEyebrowMobile: 'DENGAN KEBAIKAN DARI',
     ingTitleLine1: 'Komposisi',
     ingTitleLine2: 'Bahan Aktif',
     ingMobileTitleHtml: 'Komposisi<br>8 Bahan Aktif',
     ing1Title: 'Soy Oligopeptide',
     ing1Desc: 'Meratakan dan menghaluskan warna kulit.',
+    ing1TitleMobile: 'Soy Oligopeptide',
+    ing1DescMobile: 'Meratakan dan menghaluskan warna kulit.',
     ing2Title: 'Red Beet Powder',
     ing2Desc: 'Bahan antioksidan alami dan antiinflamasi.',
+    ing2TitleMobile: 'Red Beet Powder',
+    ing2DescMobile: 'Bahan antioksidan alami dan antiinflamasi.',
     ing3Title: 'Vegetable Collagen',
     ing3Desc: 'Kolagen berbasis tumbuhan yang aman untuk vegan maupun yang alergi ikan.',
+    ing3TitleMobile: 'Vegetable Collagen',
+    ing3DescMobile: 'Kolagen berbasis tumbuhan yang aman untuk vegan maupun yang alergi ikan.',
     ing4Title: 'Algae',
     ing4Desc: 'Menghidrasi dan melembapkan kulit.',
+    ing4TitleMobile: 'Algae',
+    ing4DescMobile: 'Menghidrasi dan melembapkan kulit.',
     ing5Title: 'Blackcurrant Powder',
     ing5Desc: 'Memberi rasa berry yang menyegarkan, membantu mengatasi jerawat dan mengurangi produksi sebum.',
+    ing5TitleMobile: 'Blackcurrant Powder',
+    ing5DescMobile: 'Memberi rasa berry yang menyegarkan, membantu mengatasi jerawat dan mengurangi produksi sebum.',
     ing6Title: 'Asam Askorbat',
     ing6Desc: 'Antioksidan untuk membantu melindungi tubuh dari radikal bebas.',
+    ing6TitleMobile: 'Asam Askorbat',
+    ing6DescMobile: 'Antioksidan untuk membantu melindungi tubuh dari radikal bebas.',
     ing7Title: 'Ekstrak Sakura',
     ing7Desc: 'Antioksidan alami yang membantu meratakan warna kulit.',
+    ing7TitleMobile: 'Ekstrak Sakura',
+    ing7DescMobile: 'Antioksidan alami yang membantu meratakan warna kulit.',
     ing8Title: 'L-Glutathione',
     ing8Desc: 'Melindungi sel kulit dari kerusakan oksidatif yang disebabkan oleh radikal bebas.',
+    ing8TitleMobile: 'L-Glutathione',
+    ing8DescMobile: 'Melindungi sel kulit dari kerusakan oksidatif yang disebabkan oleh radikal bebas.',
 
     // Section 7: Research
     researchEyebrow: 'PENELITIAN DAN TEMUAN TENTANG',
+    researchEyebrowMobile: 'PENELITIAN DAN TEMUAN TENTANG',
     researchTitle: 'Glucola RegenerAge II',
     research1DescHtml:
       'Kajian ilmiah nasional menjelaskan bahwa <strong class="font-bold">antioksidan menjadi salah satu pendekatan yang dipelajari untuk membantu menjaga kondisi kulit seiring bertambahnya usia.</strong>',
+    research1DescMobileHtml:
+      'Kajian ilmiah nasional menjelaskan bahwa <strong class="font-bold">antioksidan</strong> menjadi salah satu pendekatan yang dipelajari untuk membantu menjaga kondisi kulit seiring bertambahnya usia.',
     research2DescHtml:
       'Artikel internasional membahas <strong class="font-bold">potensi Vegan Collagen dalam mendukung aspek kecantikan</strong>',
+    research2DescMobileHtml:
+      'Artikel internasional membahas potensi <strong class="font-bold">Vegan Collagen</strong> dalam mendukung aspek kecantikan.',
     research1ModalTitle: 'Jurnal Sains dan Kesehatan — Penuaan Kulit dan Terapi yang Aman Bagi Geriatri',
     research2ModalTitle: 'Wiley Journal — Revitalizing Skin, Hair, Nails, and Muscles with Vegan Collagen',
 
@@ -114,31 +168,43 @@ const TRANSLATIONS = {
     testiTitleLine1: 'Perjalanan Kecantikan Mereka',
     testiTitleLine2Prefix: 'Bersama ',
     testiTitleHighlight: 'Glucola RegenerAge II',
+    testiTitleMobileHtml: 'Perjalanan Kecantikan<br>Mereka Bersama<br>Glucola RegenerAge II',
     testi1CaptionHtml: 'Review Produk<br>Glucola RegenerAge oleh<br>DJ Evelyn Nada Anjani',
     testi1CaptionMobileHtml: 'Review produk Glucola RegenerAge oleh<br><strong class="font-bold">DJ Evelyn Nada Anjani</strong>',
     testi2Quote:
       '“Perawatan dari luar dan dalam membantu membuat flek tampak memudar, kulit lebih lembap, dan terlihat lebih cerah.” — Ellyanti',
+    testi2QuoteMobile:
+      '“Perawatan dari luar dan dalam membantu membuat flek tampak memudar, kulit lebih lembap, dan terlihat lebih cerah.”',
     testi2ProductsHtml: 'Rangkaian Produk: Nano Spray, Lumiface,<br>HDL SOP &amp; Glucola RegenerAge II',
+    testi2ProductsMobile: 'Rangkaian produk Nano Spray, Lumiface, HDL SOP & Glucola RegenerAge II',
     testi3CaptionHtml: 'Testimoni produk<br>Glucola RegenerAge oleh<br>ibu Mia',
     testi3CaptionMobileHtml: 'Testimoni produk Glucola RegenerAge oleh<br><strong class="font-bold">Ibu Mia</strong>',
     testiClosing: 'Selanjutnya Giliran Anda!',
 
     // Section 9: Final CTA
     ctaEyebrow: 'Usiamu Akan Terus Bertambah',
+    ctaEyebrowMobile: 'Usiamu akan terus bertambah',
     ctaTitleHtml: 'Kilaumu tak<br>harus memudar!',
+    ctaTitleMobileHtml: 'Kilaumu tak<br>harus memudar!',
     ctaBodyHtml:
       'Lengkapi perawatan kecantikan dari dalam tubuh.<br>Pilih <strong class="font-extrabold">Glucola RegenerAge II</strong> yang lebih selaras<br class="hidden lg:inline"> dengan gaya hidupmu!',
+    ctaBodyMobileHtml:
+      'Lengkapi perawatan kecantikan dari dalam tubuh. Pilih <strong class="font-bold">Glucola RegenerAge II</strong> yang lebih selaras dengan gaya hidupmu!',
 
     // Section 10: FAQ
     faqTitle: 'FAQ',
     faqSubtitle: 'FREQUENTLY ASKED QUESTION',
+    faqSubtitleMobile: 'FREQUENTLY ASKED QUESTIONS',
     faq1Q: 'Bagaimana anjuran menyajikan Glucola RegenerAge II?',
+    faq1QMobile: 'Bagaimana anjuran menyajikan Glucola RegenerAge II?',
     faq1A:
       'Larutkan 1 sachet Glucola RegenerAge II ke dalam 150 ml air, lalu aduk hingga tercampur rata. Hindari penggunaan air panas untuk menjaga kualitas kandungan collagen di dalamnya.',
     faq2Q: 'Bagaimana cara menyimpan Glucola RegenerAge II agar kualitas produk tetap terjaga?',
+    faq2QMobile: 'Bagaimana cara menyimpan Glucola RegenerAge II agar kualitas produk tetap terjaga?',
     faq2A:
       'Simpan di tempat sejuk dan kering, jauh dari sinar matahari. Habiskan 1 sachet dalam sekali konsumsi setelah dibuka.',
     faq3Q: 'Siapa saja yang cocok mengonsumsi Glucola RegenerAge II?',
+    faq3QMobile: 'Siapa saja yang cocok mengonsumsi Glucola RegenerAge II?',
     faq3A:
       'Cocok untuk kamu yang ingin merawat kecantikan dari dalam dan mendapatkan dukungan antioksidan, termasuk vegetarian, vegan, atau yang menghindari bahan berbasis ikan.',
 
@@ -162,35 +228,47 @@ const TRANSLATIONS = {
     heroEyebrow: 'Getting older? No worries!',
     heroTitleLine1: 'Skincare Like',
     heroTitleLine2: 'a K-Beauty Star!',
+    heroTitleMobileLine1: 'Care for Your Skin',
+    heroTitleMobileLine2: 'Like a K-Star!',
     heroSubHtml:
       'Pair <strong class="font-bold">topical skincare with beauty nutrition from within</strong><br class="hidden lg:inline"> with Glucola RegenerAge II',
     heroSubMobileHtml:
-      'Pair topical skincare with beauty nutrition from within with <strong class="font-bold">Glucola RegenerAge II</strong>',
+      'Nourish your skin from within. Complete your skincare routine with <strong class="font-bold">Glucola RegenerAge II</strong>',
     badgeHalalTitle: 'Halal MUI',
     badgeHalalSub: 'ID00410000262430921',
     badgeBpomTitle: 'BPOM RI',
     badgeBpomSub: 'MD 867031013367',
     badgeVeganTitle: 'Vegan Friendly',
     badgeVeganSub: 'No animal ingredients',
+    badgeVeganSubMobile: 'No animal ingredients',
 
     // Section 2: Problem
     problemEyebrow: 'As You Get Older<span class="italic">…</span>',
+    problemEyebrowMobile: 'As you get older...',
     problemTitleLine1: 'What Changes Are You',
     problemTitleLine2: 'Noticing in Your Skin?',
+    problemTitleMobileLine1: 'What Changes Have You',
+    problemTitleMobileLine2: 'Noticed in Your Skin?',
     symptom1: 'Skin starts to look dull',
     symptom2: 'Skin feels drier',
     symptom3: 'Skin starts to lose elasticity',
     symptom4: 'Fine lines start to appear',
     symptom5: 'Skin looks tired more easily',
+    symptom1Mobile: 'Your skin looks duller',
+    symptom2Mobile: 'It feels drier',
+    symptom3Mobile: 'It feels less firm',
+    symptom4Mobile: 'Fine lines start to appear',
+    symptom5Mobile: 'Your skin looks tired more often',
     problemPromptHtml:
       'Want to <strong class="font-bold">care for your skin before signs of aging show</strong>?',
+    problemPromptMobileHtml: 'Want to care for your skin before the signs of aging become more visible?',
     problemCta: 'Find My Beauty Routine',
 
     // Section 3: Age Progression
     ageLeadDesktopHtml:
       'As you age, everyday activities can also affect your skin’s moisture,<br>tone, elasticity, and the appearance of fine lines.',
     ageLeadMobile:
-      'As you age, everyday activities can also affect your skin’s moisture, tone, elasticity, and the appearance of fine lines.',
+      'Age and daily habits can affect your skin’s moisture, tone and elasticity, as well as how noticeable fine lines are.',
     agePrefix: 'Age',
     age20Tag: 'Maintain',
     age30Tag: 'Protect',
@@ -199,64 +277,106 @@ const TRANSLATIONS = {
     ageBottomDesktopHtml:
       'That’s why skin care goes<br><span class="font-extrabold">beyond what you put on your skin!</span>',
     ageBottomMobileHtml:
-      'That’s why skin care goes<br>beyond what you put<br>on your skin!',
+      'Healthy Skin Starts<br>From Within, Too',
 
     // Section 4: Vegan Lifestyle
     veganTitleLine1: '<span class="italic font-normal">When</span> Beauty',
     veganTitleLine2: '<span class="italic font-normal">Meets a </span>Vegan Lifestyle',
-    veganTitleMobileLine2: '<span class="italic font-normal">Meets a </span>Vegan Lifestyle',
+    veganTitleMobileLine2: '<span class="italic font-normal">Meets </span>a Vegan Lifestyle',
     veganPara1:
       'Whether you’re vegetarian, vegan, or allergic to fish, you can still support your beauty routine from within.',
+    veganPara1Mobile:
+      'Whether you’re vegetarian, vegan or allergic to fish, you can still nourish your skin from within.',
     veganPara2Html:
       'Glucola RegenerAge II features a <strong class="font-extrabold">vegan-friendly formula</strong> made with a blend of <strong class="font-extrabold">plant-based collagen ingredients.</strong>',
+    veganPara2MobileHtml:
+      'Glucola RegenerAge II combines <strong class="font-bold">vegan-friendly ingredients</strong> with <strong class="font-bold">plant-based collagen.</strong>',
     veganCheck1: 'Helps reduce signs of aging',
     veganCheck2: 'Helps brighten dull skin',
     veganCheck3: 'Antioxidant support',
+    veganCheck1Mobile: 'Helps reduce visible signs of aging',
+    veganCheck2Mobile: 'Helps brighten dull skin',
+    veganCheck3Mobile: 'Provides antioxidant protection',
 
     // Section 5: Why Choose
     whyEyebrow: 'Why Choose',
+    whyEyebrowMobile: 'Why Choose',
     why1Title: 'Plant-Based Collagen',
     why1Desc: 'Contains collagen from plants. Vegan-friendly and hypoallergenic.',
+    why1TitleMobile: 'Plant-Based Collagen',
+    why1DescMobile: 'Made with plant-based collagen that’s vegan-friendly and hypoallergenic.',
     why2Title: 'Drinkable Skincare',
     why2Desc: 'A supplement that supports your skincare routine by nourishing skin from within. Safe for daily use.',
+    why2TitleMobile: 'Skincare You Can Drink',
+    why2DescMobile: 'A daily supplement that supports your skincare routine by nourishing your skin from within.',
     why3Title: 'Antioxidant Support',
     why3Desc: 'A blend of antioxidants helps protect cells from free radicals.',
+    why3TitleMobile: 'Antioxidant Support',
+    why3DescMobile: 'A blend of antioxidants helps protect your cells from free radicals.',
     why4Title: 'Refreshing Flavor',
     why4Desc: 'Refreshing blackcurrant flavor makes Glucola RegenerAge II enjoyable to drink.',
+    why4TitleMobile: 'Refreshing Flavor',
+    why4DescMobile: 'A refreshing blackcurrant flavor makes Glucola RegenerAge II a treat to drink every day.',
     why5Title: 'Zero-Calorie Sweetener',
     why5Desc: 'Sweetened with stevia to keep calories low.',
+    why5TitleMobile: 'Zero-Calorie Sweetener',
+    why5DescMobile: 'Stevia adds sweetness while keeping the calorie count low.',
     why6Title: 'Halal & BPOM Certified',
     why6Desc: 'Glucola RegenerAge II is MUI halal-certified and meets BPOM RI testing requirements.',
+    why6TitleMobile: 'Halal & BPOM',
+    why6DescMobile: 'Glucola RegenerAge II is certified halal by MUI and has passed testing by Indonesia’s BPOM.',
 
     // Section 6: 8 Active Ingredients
     ingEyebrow: 'Made with',
+    ingEyebrowMobile: 'INSIDE THE FORMULA',
     ingTitleLine1: 'Active',
     ingTitleLine2: 'Ingredients',
     ingMobileTitleHtml: '8 Active<br>Ingredients',
     ing1Title: 'Soy Oligopeptide',
     ing1Desc: 'Evens skin tone and smooths skin texture.',
+    ing1TitleMobile: 'Soy Oligopeptide',
+    ing1DescMobile: 'Helps smooth skin and even out skin tone.',
     ing2Title: 'Red Beet Powder',
     ing2Desc: 'Natural antioxidant; anti-inflammatory.',
+    ing2TitleMobile: 'Red Beet Powder',
+    ing2DescMobile: 'A natural source of antioxidants with anti-inflammatory properties.',
     ing3Title: 'Plant-Based Collagen',
     ing3Desc: 'Safe for vegans and people with fish allergies.',
+    ing3TitleMobile: 'Plant-Based Collagen',
+    ing3DescMobile: 'A plant-based alternative to fish collagen for vegans and people who avoid fish.',
     ing4Title: 'Algae',
     ing4Desc: 'Hydrates and moisturizes skin.',
+    ing4TitleMobile: 'Algae',
+    ing4DescMobile: 'Hydrates and moisturizes your skin.',
     ing5Title: 'Blackcurrant Powder',
     ing5Desc: 'Refreshing berry flavor; helps address acne and reduce sebum.',
+    ing5TitleMobile: 'Blackcurrant Powder',
+    ing5DescMobile: 'Adds a refreshing berry flavor and helps manage acne and reduce excess oil production.',
     ing6Title: 'Ascorbic Acid',
     ing6Desc: 'Antioxidant protection against free radicals.',
+    ing6TitleMobile: 'Ascorbic Acid',
+    ing6DescMobile: 'An antioxidant that helps protect the body from free radicals.',
     ing7Title: 'Sakura Extract',
     ing7Desc: 'Natural antioxidant that helps even skin tone.',
+    ing7TitleMobile: 'Sakura Extract',
+    ing7DescMobile: 'A natural antioxidant that helps even out skin tone.',
     ing8Title: 'L-Glutathione',
     ing8Desc: 'Protects skin cells from oxidative damage caused by free radicals.',
+    ing8TitleMobile: 'L-Glutathione',
+    ing8DescMobile: 'Helps protect skin cells from oxidative damage caused by free radicals.',
 
     // Section 7: Research
     researchEyebrow: 'RESEARCH AND FINDINGS ON',
+    researchEyebrowMobile: 'RESEARCH ON INGREDIENTS IN',
     researchTitle: 'Glucola RegenerAge II',
     research1DescHtml:
       'Indonesian research notes that <strong class="font-bold">antioxidants are being studied for their potential to support skin health as we age.</strong>',
+    research1DescMobileHtml:
+      'An Indonesian study explores how <strong class="font-bold">antioxidants</strong> may help maintain healthy skin as we age.',
     research2DescHtml:
       'An international article explores <strong class="font-bold">the potential beauty benefits of vegan collagen.</strong>',
+    research2DescMobileHtml:
+      'An international article explores the potential benefits of <strong class="font-bold">vegan collagen</strong> for skin health.',
     research1ModalTitle: 'Indonesian Journal of Health Sciences — Skin Aging and Safe Management',
     research2ModalTitle: 'Wiley Journal — Revitalizing Skin, Hair, Nails, and Muscles with Vegan Collagen',
 
@@ -264,31 +384,43 @@ const TRANSLATIONS = {
     testiTitleLine1: 'Their Beauty Journey',
     testiTitleLine2Prefix: 'with ',
     testiTitleHighlight: 'Glucola RegenerAge II',
+    testiTitleMobileHtml: 'Their Beauty<br>Journeys with<br>Glucola RegenerAge II',
     testi1CaptionHtml: 'Glucola RegenerAge<br>Review by DJ Evelyn<br>Nada Anjani',
-    testi1CaptionMobileHtml: 'Glucola RegenerAge Review by<br><strong class="font-bold">DJ Evelyn Nada Anjani</strong>',
+    testi1CaptionMobileHtml: 'Glucola RegenerAge reviewed by<br><strong class="font-bold">DJ Evelyn Nada Anjani</strong>',
     testi2Quote:
       '“Care from the outside and within helps dark spots look less visible and skin look brighter and feel more hydrated.” — Ellyanti',
+    testi2QuoteMobile:
+      '“Combining skincare with nutrition helped my dark spots fade. My skin feels more hydrated and looks brighter.”',
     testi2ProductsHtml: 'Products used: Nano Spray, Lumiface,<br>HDL SOP &amp; Glucola RegenerAge II',
+    testi2ProductsMobile: 'Products used: Nano Spray, Lumiface, HDL SOP & Glucola RegenerAge II',
     testi3CaptionHtml: 'Glucola RegenerAge<br>Testimonial by Ms. Mia',
-    testi3CaptionMobileHtml: 'Glucola RegenerAge Testimonial by<br><strong class="font-bold">Ms. Mia</strong>',
+    testi3CaptionMobileHtml: 'A Glucola RegenerAge testimonial from<br><strong class="font-bold">Mia</strong>',
     testiClosing: 'Now It’s Your Turn!',
 
     // Section 9: Final CTA
     ctaEyebrow: 'You’ll keep getting older',
+    ctaEyebrowMobile: 'As the years go by...',
     ctaTitleHtml: 'Your glow doesn’t<br>have to fade!',
+    ctaTitleMobileHtml: 'Your Glow Doesn’t<br>Have to Fade!',
     ctaBodyHtml:
       'Support your beauty routine from within.<br>Choose <strong class="font-extrabold">Glucola RegenerAge II</strong> for a better<br class="hidden lg:inline"> fit with your lifestyle!',
+    ctaBodyMobileHtml:
+      'Nourish your skin from within. Choose <strong class="font-bold">Glucola RegenerAge II</strong> for a beauty routine that fits your lifestyle.',
 
     // Section 10: FAQ
     faqTitle: 'FAQ',
     faqSubtitle: 'FREQUENTLY ASKED QUESTIONS',
+    faqSubtitleMobile: 'FREQUENTLY ASKED QUESTIONS',
     faq1Q: 'How should I prepare Glucola RegenerAge II?',
+    faq1QMobile: 'How should I prepare Glucola RegenerAge II?',
     faq1A:
       'Dissolve 1 sachet of Glucola RegenerAge II into 150 ml of water and stir well until evenly mixed. Avoid using hot water to preserve the quality of the collagen content.',
     faq2Q: 'How should I store Glucola RegenerAge II to maintain its quality?',
+    faq2QMobile: 'How should I store Glucola RegenerAge II to keep it fresh?',
     faq2A:
       'Store in a cool, dry place away from direct sunlight. Consume 1 sachet in a single serving immediately after opening.',
     faq3Q: 'Who can take Glucola RegenerAge II?',
+    faq3QMobile: 'Who can take Glucola RegenerAge II?',
     faq3A:
       'Suitable for anyone looking to support beauty from within with daily antioxidant support—including vegetarians, vegans, and those avoiding fish-based ingredients.',
 
