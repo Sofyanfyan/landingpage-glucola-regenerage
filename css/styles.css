@@ -1,0 +1,214 @@
+/* ==========================================================================
+   Glucola RegenerAge II — Custom Styles & Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Design System Colors */
+  --purple-deep: #5b3993;
+  --purple-body: #603d99;
+  --purple-mid: #7853b2;
+  --purple-light: #a881e7;
+  --purple-accent: #514090;
+  --lavender-bg: #ebe4f5;
+  --lavender-card: #bfb0dd;
+  --lavender-soft: #e5d5ef;
+  --pink-badge: #eaa5dd;
+  --pink-highlight: #e661e2;
+
+  /* Proportional desktop unit: 1u = 1px at 1920px viewport, fluid down to 1024px */
+  --canvas-w: min(100vw, 1920px);
+  --u: calc(var(--canvas-w) / 1920);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  color: var(--purple-body);
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ultrawide shell: hard-cap max width at 1920px and center on wider monitors */
+.site-shell {
+  width: 100%;
+  max-width: 1920px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Font families */
+.font-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-opensans {
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Brand gradient text matching Figma bg-gradient-to-l from-[#a881e7] to-[#5b3993] */
+.text-brand-gradient {
+  background-image: linear-gradient(to left, #a881e7, #5b3993);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-brand-gradient-v {
+  background-image: linear-gradient(to top, #a881e7, #5b3993);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Vertical flip matching Figma's -rotate-180 -scale-x-100 exported SVG coordinate frame */
+.icon-flip-y {
+  transform: scaleY(-1);
+}
+
+/* Desktop proportional canvas container */
+.desktop-canvas {
+  width: 100%;
+  max-width: 1920px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Subtle card shadows matching Figma */
+.why-card-shadow {
+  box-shadow: 0 8px 24px rgba(91, 57, 147, 0.12);
+}
+
+.faq-card-shadow {
+  box-shadow: 0 12px 32px rgba(120, 83, 178, 0.14);
+}
+
+/* Text shadow helpers */
+.text-shadow-white-bar {
+  text-shadow: 0 3px 4px rgba(0, 0, 0, 0.25);
+}
+
+.text-shadow-age {
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* FAQ Accordion smooth animation */
+.faq-answer-wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.25s ease;
+  opacity: 0;
+}
+
+.faq-item.is-open .faq-answer-wrapper {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.faq-answer-inner {
+  overflow: hidden;
+}
+
+.faq-chevron-btn img {
+  transform-origin: center;
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), filter 0.2s ease;
+}
+
+.faq-item.is-open .faq-chevron-btn img {
+  transform: rotate(180deg);
+}
+
+/* Interactive button hover polish */
+.shop-now-btn {
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+
+.shop-now-btn:hover {
+  transform: scale(1.04);
+  filter: drop-shadow(0 10px 22px rgba(168, 129, 231, 0.45));
+}
+
+.shop-now-btn:active {
+  transform: scale(0.98);
+}
+
+/* Language switcher menu */
+.lang-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+}
+
+.lang-switcher.is-open .lang-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Modal backdrop & animation */
+.modal-overlay {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.modal-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-panel {
+  transform: scale(0.95) translateY(8px);
+  transition: transform 0.22s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.modal-overlay.is-open .modal-panel {
+  transform: scale(1) translateY(0);
+}
+
+/* Play button pulse hover */
+.video-trigger:hover .play-badge {
+  transform: scale(1.09);
+}
+
+.play-badge {
+  transition: transform 0.22s ease;
+}
+
+/* Zoom badge hover */
+.research-trigger:hover .zoom-badge {
+  transform: scale(1.1);
+}
+
+.zoom-badge {
+  transition: transform 0.22s ease;
+}
+
+/* Mobile section background gradients matching Glucola Indonesia & English mobile frames */
+.mobile-lavender-surface {
+  background: linear-gradient(180deg, #faf7fd 0%, #f3ebf9 50%, #f9f5fc 100%);
+}
+
+.mobile-research-surface {
+  background: linear-gradient(180deg, #f3ebf9 0%, #e4d4f4 45%, #ecdaf7 100%);
+}
+
+/* Soft radial mask for cropped portraits/products on mobile */
+.soft-fade-bottom {
+  -webkit-mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 78%, transparent 100%);
+}
